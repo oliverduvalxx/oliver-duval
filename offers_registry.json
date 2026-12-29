@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "brand": {
+    "name": "Oliver Duval",
+    "handle": "@oliver_duval",
+    "monogram": "OD",
+    "tagline": "Strategic Judgment, Books & Engineering Studio",
+    "bio": "Decision frameworks, field manuals on cognitive traps & quiet leverage, and precision engineering deliverables — all in one place.",
+    "copyright_year": 2026
+  },
+  "hub_config": {
+    "hub_url": "https://oliverduval.github.io/oliver-duval-hub/",
+    "hub_url_status": "placeholder",
+    "hub_url_note": "Replace with your live GitHub Pages URL once published, then re-run build_hub.py.",
+    "show_coming_soon": false,
+    "analytics_endpoint": "",
+    "utm_medium": "link_in_bio",
+    "utm_campaign": "oliver_duval_hub",
+    "allowed_sources": [
+      "yt",
+      "tt",
+      "fb",
+      "ig",
+      "li",
+      "x",
+      "tg",
+      "direct"
+    ]
+  },
+  "contact": {
+    "bot_username": "@OliverDuvalOrderBot",
+    "bot_link": "https://t.me/OliverDuvalOrderBot",
+    "fallback_telegram_username": "@Oliver_Duvalx",
+    "fallback_telegram_link": "https://t.me/Oliver_Duvalx",
+    "fallback_note": "For project files over 20 MB, message @Oliver_Duvalx or share a Drive link inside the bot.",
+    "expose_phone_number": false
+  },
+  "fallback_cta": {
+    "title": "Oliver Duval Hub",
+    "spoken_cta": "All my books, toolkits, and studio links are waiting at the link in my bio.",
+    "caption_cta": "Explore my books, decision toolkits, and studio links via the link in bio.",
+    "bio_label": "Link in bio"
+  },
+  "section_meta": {
+    "gumroad": {
+      "label": "Featured Toolkit",
+      "subtitle": "Ready-to-use templates, spreadsheets, and automation starter packs."
+    },
+    "kdp": {
+      "label": "Books by Oliver Duval",
+      "subtitle": "Concise field manuals in eBook and paperback on Amazon KDP."
+    },
+    "affiliate": {
+      "label": "Recommended Tools",
+      "subtitle": "Curated books, desk gear, AI tools, and vetted specialists."
+    },
+    "services": {
+      "label": "Hire Oliver Duval Studio",
+      "subtitle": "Direct ordering through Telegram @OliverDuvalOrderBot — zero middlemen."
+    }
+  },
+  "sections": {
+    "gumroad": [
+      {
+        "id": "gumroad_second_order_toolkit",
+        "category": "gumroad",
+        "title": "The Second-Order Decision Toolkit",
+        "subtitle": "Interactive Excel Journal, Bias Audit & Printable Reference Card",
+        "badge": "$9 · Digital",
+        "short_pitch": "Track assumptions, audit cognitive blind spots, weigh 2nd- and 3rd-order consequences, and calculate sunk-cost resets with live Excel formulas.",
+        "topic_tags": [
+          "cognitive bias",
+          "decision journal",
+          "decision making",
+          "mental models",
+          "sunk cost",
+          "confirmation bias",
+          "pre-mortem",
+          "second-order thinking",
+          "psychology",
+          "critical thinking",
+          "bias audit"
+        ],
+        "cta_label": "Get the Toolkit",
+        "cta_line": "Grab the interactive Second-Order Decision Toolkit at the link in my bio.",
+        "url": "",
+        "status": "https://4384095243518.gumroad.com/l/hyleqb?wanted=true"
+      },
+      {
+        "id": "gumroad_executive_defense_deck",
+        "category": "gumroad",
+        "title": "Executive Defense Deck Template",
+        "subtitle": "10 Editable Slides · English LTR & Arabic RTL · Obsidian & Gold",
+        "badge": "$12 · PPTX",
+        "short_pitch": "Reusable 16:9 widescreen PowerPoint template for thesis defenses, board reviews, and bilingual proposals with editable native charts.",
+        "topic_tags": [
+          "presentation",
+          "powerpoint",
+          "pptx",
+          "slide deck",
+          "defense deck",
+          "arabic rtl",
+          "pitch deck",
+          "executive slides",
+          "graduation project"
+        ],
+        "cta_label": "Get the Template",
+        "cta_line": "Download the bilingual obsidian-and-gold defense deck template via the link in bio.",
+        "url": "",
+        "status": "https://4384095243518.gumroad.com/l/oydnbh?wanted=true"
+      },
+      {
+        "id": "gumroad_engineering_starter_pack",
+        "category": "gumroad",
+        "title": "Engineering Automation Starter Pack",
+        "subtitle": "MATLAB PID Tuning Template + RTL PDF-to-Excel Python Script",
+        "badge": "$15 · Code Pack",
+        "short_pitch": "Built for students & engineers: documented PID step/Bode tuning script plus a reusable Arabic/English RTL-safe PDF-to-Excel converter.",
+        "topic_tags": [
+          "matlab",
+          "pid tuning",
+          "control systems",
+          "engineering",
+          "automation",
+          "pdf to excel",
+          "python script",
+          "simulink",
+          "bode plot",
+          "solidworks",
+          "cad"
+        ],
+        "cta_label": "Get the Starter Pack",
+        "cta_line": "Pick up the Engineering Automation Starter Pack at the link in my bio.",
+        "url": "",
+        "status": "https://4384095243518.gumroad.com/l/igddcv?wanted=true"
+      }
+    ],
+    "kdp": [
+      {
+        "id": "kdp_the_quiet_frame",
+        "category": "kdp",
+        "title": "The Quiet Frame",
+        "subtitle": "How to Read Hidden Leverage, Hold Your Frame, and Navigate High-Stakes Rooms",
+        "badge": "eBook $4.99 · PB $11.99",
+        "short_pitch": "Nine calm, repeatable psychological shifts to read incentives, dismantle false urgency, defend against covert traps, and hold leverage without theatrical aggression.",
+        "topic_tags": [
+          "negotiation",
+          "power dynamics",
+          "hidden leverage",
+          "manipulation",
+          "dark psychology",
+          "frame control",
+          "false urgency",
+          "persuasion",
+          "executive presence",
+          "social dynamics",
+          "boundaries",
+          "covert tactics"
+        ],
+        "cta_label": "Read on Amazon",
+        "cta_line": "Go deeper with my book The Quiet Frame — find it at the link in my bio.",
+        "url": "",
+        "status": "placeholder"
+      },
+      {
+        "id": "kdp_the_second_order_mind",
+        "category": "kdp",
+        "title": "The Second-Order Mind",
+        "subtitle": "How to Outthink Cognitive Traps, Audit Your Own Blind Spots, and Make Decisions That Age Well",
+        "badge": "eBook $4.99 · PB $11.99",
+        "short_pitch": "A concise field manual with nine decision audits — from Consequence Ledgers and Outside-View Anchoring to Zero-Base Resets and Pre-Mortems.",
+        "topic_tags": [
+          "cognitive bias",
+          "cognitive traps",
+          "blind spots",
+          "second-order thinking",
+          "decision making",
+          "sunk cost fallacy",
+          "confirmation bias",
+          "motivated reasoning",
+          "base rate",
+          "survivorship bias",
+          "probability calibration",
+          "pre-mortem",
+          "heuristics",
+          "psychology"
+        ],
+        "cta_label": "Read on Amazon",
+        "cta_line": "Go deeper with my book The Second-Order Mind — find it at the link in my bio.",
+        "url": "",
+        "status": "placeholder"
+      }
+    ],
+    "affiliate": [
+      {
+        "id": "aff_amazon_books_desk",
+        "category": "affiliate",
+        "title": "Essential Reading & Minimal Desk Setup",
+        "subtitle": "Amazon Associates — Curated List",
+        "badge": "Affiliate",
+        "short_pitch": "Foundational books on strategy, behavioral economics, and engineering clarity alongside distraction-free desk essentials.",
+        "topic_tags": [
+          "books",
+          "reading list",
+          "desk setup",
+          "amazon",
+          "study setup",
+          "workspace",
+          "hardware",
+          "productivity gear"
+        ],
+        "cta_label": "Browse Recommendations",
+        "cta_line": "Check out my curated books and desk essentials at the link in my bio.",
+        "affiliate_disclosure": "#ad — affiliate link",
+        "url": "",
+        "status": "placeholder"
+      },
+      {
+        "id": "aff_partnerstack_ai_tools",
+        "category": "affiliate",
+        "title": "Recommended AI & Workflow Tools",
+        "subtitle": "PartnerStack & AI Stack",
+        "badge": "Affiliate",
+        "short_pitch": "Handpicked AI assistants, research workflows, and automation software worth paying for when building lean solo systems.",
+        "topic_tags": [
+          "ai tools",
+          "best ai tools",
+          "artificial intelligence",
+          "ai workflow",
+          "automation software",
+          "productivity tools",
+          "partnerstack",
+          "saas",
+          "llm tools",
+          "solo business"
+        ],
+        "cta_label": "See the AI Stack",
+        "cta_line": "See the AI and workflow tools I recommend at the link in my bio.",
+        "affiliate_disclosure": "#ad — affiliate link",
+        "url": "",
+        "status": "placeholder"
+      },
+      {
+        "id": "aff_fiverr_affiliates",
+        "category": "affiliate",
+        "title": "Hire Vetted Freelance Specialists",
+        "subtitle": "Fiverr Affiliates — Overflow Support",
+        "badge": "Affiliate",
+        "short_pitch": "Need voiceover talent, specialty branding, or quick overflow production? Browse vetted specialists I point founders toward.",
+        "topic_tags": [
+          "fiverr",
+          "freelancer",
+          "outsource",
+          "hire specialist",
+          "voiceover",
+          "logo design",
+          "video editing",
+          "gig economy"
+        ],
+        "cta_label": "Explore Specialists",
+        "cta_line": "Browse vetted freelance specialists at the link in my bio.",
+        "affiliate_disclosure": "#ad — affiliate link",
+        "url": "",
+        "status": "placeholder"
+      }
+    ],
+    "services": [
+      {
+        "id": "svc_presentations",
+        "category": "services",
+        "title": "Executive & Defense Presentations",
+        "subtitle": "Custom English LTR & Arabic RTL Decks",
+        "badge": "Telegram Bot",
+        "short_pitch": "Board-ready pitch decks and graduation project defenses crafted with clean visual hierarchy, editable charts, and native Arabic RTL typography.",
+        "topic_tags": [
+          "presentation",
+          "powerpoint",
+          "pptx",
+          "thesis defense",
+          "graduation project",
+          "pitch deck",
+          "slide design",
+          "slides"
+        ],
+        "cta_label": "Order on Telegram",
+        "cta_line": "Need a sharp custom defense or executive deck? Order through the Telegram bot at the link in my bio.",
+        "url": "https://t.me/OliverDuvalOrderBot",
+        "status": "live"
+      },
+      {
+        "id": "svc_solidworks_cad",
+        "category": "services",
+        "title": "SolidWorks CAD & 3D Modeling",
+        "subtitle": "Parts, Assemblies, Drawings & STEP/STL",
+        "badge": "Telegram Bot",
+        "short_pitch": "Parametric 3D parts, verified assemblies, interference checks, engineering drawings, and 3D-print-ready STEP/STL exports.",
+        "topic_tags": [
+          "solidworks",
+          "cad",
+          "3d modeling",
+          "mechanical engineering",
+          "step export",
+          "stl",
+          "3d printing",
+          "engineering drawing",
+          "assembly",
+          "gd&t"
+        ],
+        "cta_label": "Order on Telegram",
+        "cta_line": "Need custom SolidWorks CAD or 3D models? Send your brief via the Telegram bot at the link in my bio.",
+        "url": "https://t.me/OliverDuvalOrderBot",
+        "status": "live"
+      },
+      {
+        "id": "svc_matlab_control",
+        "category": "services",
+        "title": "MATLAB & Simulink Modeling",
+        "subtitle": "PID Tuning, Simulation & Publication Plots",
+        "badge": "Telegram Bot",
+        "short_pitch": "Clean MATLAB scripts, control-system PID tuning, Simulink simulations, signal analysis, and high-DPI thesis-ready plots.",
+        "topic_tags": [
+          "matlab",
+          "simulink",
+          "pid",
+          "pid tuning",
+          "control systems",
+          "signal processing",
+          "numerical analysis",
+          "bode",
+          "engineering simulation"
+        ],
+        "cta_label": "Order on Telegram",
+        "cta_line": "Need MATLAB simulation or PID tuning help? Message the Telegram order bot at the link in my bio.",
+        "url": "https://t.me/OliverDuvalOrderBot",
+        "status": "live"
+      },
+      {
+        "id": "svc_promo_reels",
+        "category": "services",
+        "title": "Promo Reels & Short-Form Video",
+        "subtitle": "High-Retention 9:16 Editorial Motion",
+        "badge": "Telegram Bot",
+        "short_pitch": "Crisp 1080x1920 editorial reels with kinetic captions, pacing hooks, and clean audio polish for launches, brands, and creators.",
+        "topic_tags": [
+          "promo reel",
+          "short form video",
+          "reels editing",
+          "tiktok video",
+          "youtube shorts",
+          "motion graphics",
+          "video production"
+        ],
+        "cta_label": "Order on Telegram",
+        "cta_line": "Want high-retention promo reels like this built for your brand? Order at the link in my bio.",
+        "url": "https://t.me/OliverDuvalOrderBot",
+        "status": "live"
+      },
+      {
+        "id": "svc_pdf_to_excel",
+        "category": "services",
+        "title": "PDF-to-Excel RTL Conversion",
+        "subtitle": "Arabic/English Invoices & Live Formulas",
+        "badge": "Telegram Bot",
+        "short_pitch": "Messy Arabic or mixed Arabic/English PDFs converted into clean, deduplicated RTL Excel workbooks with live working SUM/VAT formulas.",
+        "topic_tags": [
+          "pdf to excel",
+          "arabic excel",
+          "rtl spreadsheet",
+          "invoice extraction",
+          "data cleanup",
+          "excel formulas",
+          "spreadsheet automation"
+        ],
+        "cta_label": "Order on Telegram",
+        "cta_line": "Have messy Arabic or English PDFs to convert cleanly into Excel? Order via the Telegram bot in my bio.",
+        "url": "https://t.me/OliverDuvalOrderBot",
+        "status": "live"
+      }
+    ]
+  }
+}
