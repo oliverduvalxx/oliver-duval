@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oliver Duval — Official Hub</title>
+  <meta name="description" content="Strategic Judgment, Books &amp; Engineering Studio — Decision frameworks, field manuals on cognitive traps &amp; quiet leverage, and precision engineering deliverables — all in one place.">
+  <meta name="theme-color" content="#0E0E10">
+  <meta property="og:title" content="Oliver Duval — Official Hub">
+  <meta property="og:description" content="Strategic Judgment, Books &amp; Engineering Studio">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #0E0E10;
+      --surface: #151519;
+      --surface-hover: #1B1B21;
+      --gold: #C8A96A;
+      --gold-bright: #E2C88E;
+      --gold-dim: rgba(200, 169, 106, 0.28);
+      --gold-tint: rgba(200, 169, 106, 0.10);
+      --text: #F4F0E8;
+      --muted: #A8A297;
+      --line: #28262B;
+      --radius: 14px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 42% at 50% 0%, rgba(200, 169, 106, 0.11), transparent 72%),
+        linear-gradient(180deg, #0E0E10 0%, #0B0B0D 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.5;
+      padding: 28px 16px 48px;
+    }
+    .shell {
+      max-width: 540px;
+      margin: 0 auto;
+    }
+    .top-rule {
+      height: 2px;
+      width: 64px;
+      margin: 0 auto 22px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .hero {
+      text-align: center;
+      padding: 8px 8px 20px;
+    }
+    .monogram {
+      width: 74px;
+      height: 74px;
+      margin: 0 auto 16px;
+      border-radius: 20px;
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(145deg, #1B1915 0%, #101012 100%);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48), inset 0 0 0 1px rgba(200, 169, 106, 0.16);
+      display: grid;
+      place-items: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      user-select: none;
+    }
+    .brand-name {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+    .brand-tagline {
+      margin: 6px 0 0;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .brand-bio {
+      margin: 12px auto 0;
+      max-width: 440px;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin: 18px 0 28px;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(21, 21, 25, 0.85);
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: border-color 160ms ease, color 160ms ease, background 160ms ease;
+    }
+    .nav-pill:hover, .nav-pill:focus-visible {
+      border-color: var(--gold);
+      color: var(--gold-bright);
+      background: var(--gold-tint);
+      outline: none;
+    }
+    .hub-section {
+      margin-bottom: 30px;
+    }
+    .section-header {
+      margin-bottom: 12px;
+      padding-left: 2px;
+    }
+    .section-kicker {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      font-weight: 700;
+      color: var(--gold);
+      opacity: 0.9;
+    }
+    .section-title {
+      margin: 2px 0 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .section-subtitle {
+      margin: 3px 0 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .offer-card {
+      position: relative;
+      display: block;
+      padding: 16px 17px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: inherit;
+      text-decoration: none;
+      overflow: hidden;
+      transition: transform 160ms ease, border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+    }
+    .offer-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 3px;
+      background: var(--gold-dim);
+      transition: background 160ms ease;
+    }
+    .offer-card.is-live:hover,
+    .offer-card.is-live:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      background: var(--surface-hover);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42);
+      outline: none;
+    }
+    .offer-card.is-live:hover::before,
+    .offer-card.is-live:focus-visible::before {
+      background: var(--gold);
+    }
+    .offer-card.is-soon {
+      opacity: 0.72;
+      cursor: default;
+      border-style: dashed;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+    .card-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.69rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--gold-bright);
+      background: var(--gold-tint);
+      border: 1px solid var(--gold-dim);
+      white-space: nowrap;
+    }
+    .card-badge.is-soon-badge {
+      color: var(--muted);
+      background: rgba(168, 162, 151, 0.10);
+      border-color: rgba(168, 162, 151, 0.25);
+    }
+    .card-badge.is-disclosure {
+      color: #D9C398;
+      background: rgba(200, 169, 106, 0.08);
+      border-color: rgba(200, 169, 106, 0.35);
+    }
+    .card-subtitle {
+      margin: 4px 0 0;
+      font-size: 0.80rem;
+      color: var(--gold);
+      font-weight: 500;
+    }
+    .card-pitch {
+      margin: 7px 0 0;
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+    .card-cta {
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--gold);
+    }
+    .offer-card.is-live:hover .card-cta svg {
+      transform: translateX(3px);
+    }
+    .card-cta svg {
+      transition: transform 160ms ease;
+    }
+    .is-soon-cta {
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .section-note {
+      margin: 10px 2px 0;
+      font-size: 0.77rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .inline-gold-link {
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--gold-dim);
+    }
+    .inline-gold-link:hover {
+      color: var(--gold-bright);
+      border-bottom-color: var(--gold);
+    }
+    .empty-state {
+      padding: 24px;
+      text-align: center;
+      border: 1px dashed var(--line);
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+    .hub-footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .hub-footer p {
+      margin: 4px 0;
+    }
+    .debug-pill {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-dim);
+      background: var(--gold-tint);
+      color: var(--gold-bright);
+      font-size: 0.72rem;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .offer-card, .nav-pill, .card-cta svg { transition: none; }
+    }
+    @media (min-width: 600px) {
+      body { padding: 44px 20px 64px; }
+      .brand-name { font-size: 2.15rem; }
+      .offer-card { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="top-rule" aria-hidden="true"></div>
+    <header class="hero">
+      <div class="monogram" aria-hidden="true">OD</div>
+      <h1 class="brand-name">Oliver Duval</h1>
+      <p class="brand-tagline">Strategic Judgment, Books &amp; Engineering Studio</p>
+      <p class="brand-bio">Decision frameworks, field manuals on cognitive traps &amp; quiet leverage, and precision engineering deliverables — all in one place.</p>
+      <nav class="quick-nav" aria-label="Sections"><a class="nav-pill" href="#gumroad">Featured Toolkit</a><a class="nav-pill" href="#services">Hire Oliver Duval Studio</a></nav>
+    </header>
+
+    <main>
+      
+      <section class="hub-section" id="gumroad" aria-labelledby="heading-gumroad">
+        <header class="section-header">
+          <div class="section-kicker">GUMROAD</div>
+          <h2 class="section-title" id="heading-gumroad">Featured Toolkit</h2>
+          <p class="section-subtitle">Ready-to-use templates, spreadsheets, and automation starter packs.</p>
+        </header>
+        <div class="cards-stack">
+          
+        <a class="offer-card is-live" href="https://4384095243518.gumroad.com/l/hyleqb?wanted=true" target="_blank" rel="noopener noreferrer"
+           data-offer-id="gumroad_second_order_toolkit" data-category="gumroad" data-raw-url="https://4384095243518.gumroad.com/l/hyleqb?wanted=true">
+          <div class="card-top">
+            <h3 class="card-title">The Second-Order Decision Toolkit</h3>
+            <div class="badge-row"><span class="card-badge">$9 · Digital</span></div>
+          </div>
+          <p class="card-subtitle">Interactive Excel Journal, Bias Audit &amp; Printable Reference Card</p>
+          <p class="card-pitch">Track assumptions, audit cognitive blind spots, weigh 2nd- and 3rd-order consequences, and calculate sunk-cost resets with live Excel formulas.</p>
+          <div class="card-cta">
+            <span>Get the Toolkit</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        <a class="offer-card is-live" href="https://4384095243518.gumroad.com/l/oydnbh?wanted=true" target="_blank" rel="noopener noreferrer"
+           data-offer-id="gumroad_executive_defense_deck" data-category="gumroad" data-raw-url="https://4384095243518.gumroad.com/l/oydnbh?wanted=true">
+          <div class="card-top">
+            <h3 class="card-title">Executive Defense Deck Template</h3>
+            <div class="badge-row"><span class="card-badge">$12 · PPTX</span></div>
+          </div>
+          <p class="card-subtitle">10 Editable Slides · English LTR &amp; Arabic RTL · Obsidian &amp; Gold</p>
+          <p class="card-pitch">Reusable 16:9 widescreen PowerPoint template for thesis defenses, board reviews, and bilingual proposals with editable native charts.</p>
+          <div class="card-cta">
+            <span>Get the Template</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        <a class="offer-card is-live" href="https://4384095243518.gumroad.com/l/igddcv?wanted=true" target="_blank" rel="noopener noreferrer"
+           data-offer-id="gumroad_engineering_starter_pack" data-category="gumroad" data-raw-url="https://4384095243518.gumroad.com/l/igddcv?wanted=true">
+          <div class="card-top">
+            <h3 class="card-title">Engineering Automation Starter Pack</h3>
+            <div class="badge-row"><span class="card-badge">$15 · Code Pack</span></div>
+          </div>
+          <p class="card-subtitle">MATLAB PID Tuning Template + RTL PDF-to-Excel Python Script</p>
+          <p class="card-pitch">Built for students &amp; engineers: documented PID step/Bode tuning script plus a reusable Arabic/English RTL-safe PDF-to-Excel converter.</p>
+          <div class="card-cta">
+            <span>Get the Starter Pack</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        </div>
+        
+      </section>
+
+      <section class="hub-section" id="services" aria-labelledby="heading-services">
+        <header class="section-header">
+          <div class="section-kicker">SERVICES</div>
+          <h2 class="section-title" id="heading-services">Hire Oliver Duval Studio</h2>
+          <p class="section-subtitle">Direct ordering through Telegram @OliverDuvalOrderBot — zero middlemen.</p>
+        </header>
+        <div class="cards-stack">
+          
+        <a class="offer-card is-live" href="https://t.me/OliverDuvalOrderBot" target="_blank" rel="noopener noreferrer"
+           data-offer-id="svc_presentations" data-category="services" data-raw-url="https://t.me/OliverDuvalOrderBot">
+          <div class="card-top">
+            <h3 class="card-title">Executive &amp; Defense Presentations</h3>
+            <div class="badge-row"><span class="card-badge">Telegram Bot</span></div>
+          </div>
+          <p class="card-subtitle">Custom English LTR &amp; Arabic RTL Decks</p>
+          <p class="card-pitch">Board-ready pitch decks and graduation project defenses crafted with clean visual hierarchy, editable charts, and native Arabic RTL typography.</p>
+          <div class="card-cta">
+            <span>Order on Telegram</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        <a class="offer-card is-live" href="https://t.me/OliverDuvalOrderBot" target="_blank" rel="noopener noreferrer"
+           data-offer-id="svc_solidworks_cad" data-category="services" data-raw-url="https://t.me/OliverDuvalOrderBot">
+          <div class="card-top">
+            <h3 class="card-title">SolidWorks CAD &amp; 3D Modeling</h3>
+            <div class="badge-row"><span class="card-badge">Telegram Bot</span></div>
+          </div>
+          <p class="card-subtitle">Parts, Assemblies, Drawings &amp; STEP/STL</p>
+          <p class="card-pitch">Parametric 3D parts, verified assemblies, interference checks, engineering drawings, and 3D-print-ready STEP/STL exports.</p>
+          <div class="card-cta">
+            <span>Order on Telegram</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        <a class="offer-card is-live" href="https://t.me/OliverDuvalOrderBot" target="_blank" rel="noopener noreferrer"
+           data-offer-id="svc_matlab_control" data-category="services" data-raw-url="https://t.me/OliverDuvalOrderBot">
+          <div class="card-top">
+            <h3 class="card-title">MATLAB &amp; Simulink Modeling</h3>
+            <div class="badge-row"><span class="card-badge">Telegram Bot</span></div>
+          </div>
+          <p class="card-subtitle">PID Tuning, Simulation &amp; Publication Plots</p>
+          <p class="card-pitch">Clean MATLAB scripts, control-system PID tuning, Simulink simulations, signal analysis, and high-DPI thesis-ready plots.</p>
+          <div class="card-cta">
+            <span>Order on Telegram</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        <a class="offer-card is-live" href="https://t.me/OliverDuvalOrderBot" target="_blank" rel="noopener noreferrer"
+           data-offer-id="svc_promo_reels" data-category="services" data-raw-url="https://t.me/OliverDuvalOrderBot">
+          <div class="card-top">
+            <h3 class="card-title">Promo Reels &amp; Short-Form Video</h3>
+            <div class="badge-row"><span class="card-badge">Telegram Bot</span></div>
+          </div>
+          <p class="card-subtitle">High-Retention 9:16 Editorial Motion</p>
+          <p class="card-pitch">Crisp 1080x1920 editorial reels with kinetic captions, pacing hooks, and clean audio polish for launches, brands, and creators.</p>
+          <div class="card-cta">
+            <span>Order on Telegram</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        <a class="offer-card is-live" href="https://t.me/OliverDuvalOrderBot" target="_blank" rel="noopener noreferrer"
+           data-offer-id="svc_pdf_to_excel" data-category="services" data-raw-url="https://t.me/OliverDuvalOrderBot">
+          <div class="card-top">
+            <h3 class="card-title">PDF-to-Excel RTL Conversion</h3>
+            <div class="badge-row"><span class="card-badge">Telegram Bot</span></div>
+          </div>
+          <p class="card-subtitle">Arabic/English Invoices &amp; Live Formulas</p>
+          <p class="card-pitch">Messy Arabic or mixed Arabic/English PDFs converted into clean, deduplicated RTL Excel workbooks with live working SUM/VAT formulas.</p>
+          <div class="card-cta">
+            <span>Order on Telegram</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </a>
+        </div>
+        <p class="section-note">Files over 20 MB? Share a Google Drive link in the bot or send them to <a class="inline-gold-link" href="https://t.me/Oliver_Duvalx" target="_blank" rel="noopener noreferrer">@Oliver_Duvalx</a>. No phone numbers collected or exposed.</p>
+      </section>
+    </main>
+
+    <footer class="hub-footer">
+      <p>&copy; 2026 Oliver Duval. Built lightweight for fast mobile browsing.</p>
+      <p>Updated 2026-12-29</p>
+      <div id="od-debug" hidden></div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+      var CFG = {"allowedSources": ["yt", "tt", "fb", "ig", "li", "x", "tg", "direct"], "utmMedium": "link_in_bio", "utmCampaign": "oliver_duval_hub", "analyticsEndpoint": ""};
+      var STORAGE_SRC = "od_hub_src";
+      var STORAGE_CLICKS = "od_hub_clicks";
+
+      function safeGet(key) {
+        try { return window.localStorage.getItem(key); } catch (_) { return null; }
+      }
+      function safeSet(key, val) {
+        try { window.localStorage.setItem(key, val); } catch (_) { /* ignore private mode */ }
+      }
+      function normalizeSource(raw) {
+        if (!raw) return "";
+        var clean = String(raw).trim().toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 24);
+        if (!clean) return "";
+        if (Array.isArray(CFG.allowedSources) && CFG.allowedSources.length > 0) {
+          return CFG.allowedSources.indexOf(clean) !== -1 ? clean : "direct";
+        }
+        return clean;
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var paramSrc = normalizeSource(params.get("src") || params.get("utm_source"));
+      var storedSrc = normalizeSource(safeGet(STORAGE_SRC));
+      var activeSrc = paramSrc || storedSrc || "direct";
+      if (paramSrc) safeSet(STORAGE_SRC, paramSrc);
+
+      function decorateUrl(rawUrl, offerId) {
+        try {
+          var u = new URL(rawUrl);
+          if (u.protocol !== "https:" && u.protocol !== "http:") return rawUrl;
+          // Preserve clean Telegram bot deep links without mutating query parameters
+          if (u.hostname === "t.me" || u.hostname === "telegram.me") return rawUrl;
+          if (!u.searchParams.has("utm_source")) u.searchParams.set("utm_source", activeSrc);
+          if (!u.searchParams.has("utm_medium")) u.searchParams.set("utm_medium", CFG.utmMedium);
+          if (!u.searchParams.has("utm_campaign")) u.searchParams.set("utm_campaign", CFG.utmCampaign);
+          if (offerId && !u.searchParams.has("utm_content")) u.searchParams.set("utm_content", offerId);
+          return u.toString();
+        } catch (_) {
+          return rawUrl;
+        }
+      }
+
+      function readClicks() {
+        try {
+          var parsed = JSON.parse(safeGet(STORAGE_CLICKS) || "{}");
+          return parsed && typeof parsed === "object" ? parsed : {};
+        } catch (_) {
+          return {};
+        }
+      }
+
+      function recordClick(offerId, category, targetUrl) {
+        var stats = readClicks();
+        var key = offerId + "::" + activeSrc;
+        stats[key] = (stats[key] || 0) + 1;
+        safeSet(STORAGE_CLICKS, JSON.stringify(stats));
+        if (CFG.analyticsEndpoint && navigator.sendBeacon) {
+          try {
+            var payload = JSON.stringify({
+              offer_id: offerId,
+              category: category,
+              src: activeSrc,
+              url: targetUrl,
+              ts: new Date().toISOString()
+            });
+            navigator.sendBeacon(CFG.analyticsEndpoint, new Blob([payload], { type: "application/json" }));
+          } catch (_) { /* never block navigation */ }
+        }
+      }
+
+      var links = document.querySelectorAll("a.offer-card.is-live");
+      for (var i = 0; i < links.length; i++) {
+        (function (el) {
+          var rawUrl = el.getAttribute("data-raw-url") || el.getAttribute("href") || "";
+          var offerId = el.getAttribute("data-offer-id") || "unknown";
+          var category = el.getAttribute("data-category") || "general";
+          var finalUrl = decorateUrl(rawUrl, offerId);
+          el.setAttribute("href", finalUrl);
+          el.addEventListener("click", function () {
+            recordClick(offerId, category, finalUrl);
+          });
+        })(links[i]);
+      }
+
+      if (params.get("debug") === "1") {
+        var dbg = document.getElementById("od-debug");
+        if (dbg) {
+          dbg.hidden = false;
+          dbg.className = "debug-pill";
+          dbg.textContent = "src=" + activeSrc + " | links=" + links.length;
+        }
+      }
+
+      window.ODHub = {
+        source: activeSrc,
+        getStats: function () { return readClicks(); },
+        resetStats: function () { safeSet(STORAGE_CLICKS, "{}"); }
+      };
+    })();
+  </script>
+</body>
+</html>
