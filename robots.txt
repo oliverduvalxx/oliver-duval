@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oliverduvalxx.github.io/oliver-duval/sitemap.xml

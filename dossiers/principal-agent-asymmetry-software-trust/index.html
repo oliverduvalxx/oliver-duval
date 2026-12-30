@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In — Oliver Duval</title>
+  <meta name="description" content="When you install a privileged desktop binary or build a core business pipeline on a closed cloud vendor, you enter a classic principal-agent relationship where ">
+  <meta name="author" content="Oliver Duval">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="p:domain_verify" content="b1675ae48a145f008c6f848c269a43e9"/>
+  <link rel="canonical" href="https://oliverduvalxx.github.io/oliver-duval/dossiers/principal-agent-asymmetry-software-trust/">
+  
+  <meta property="og:title" content="Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In — Oliver Duval">
+  <meta property="og:description" content="When you install a privileged desktop binary or build a core business pipeline on a closed cloud vendor, you enter a classic principal-agent relationship where ">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/dossiers/principal-agent-asymmetry-software-trust/">
+  <meta property="og:site_name" content="Oliver Duval">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In — Oliver Duval">
+  <meta name="twitter:description" content="When you install a privileged desktop binary or build a core business pipeline on a closed cloud vendor, you enter a classic principal-agent relationship where ">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Oliver Duval RSS" href="https://oliverduvalxx.github.io/oliver-duval/rss.xml">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191132378804462" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In",
+  "description": "When you install a privileged desktop binary or build a core business pipeline on a closed cloud vendor, you enter a classic principal-agent relationship where the vendor's internal loss-control incentives routinely diverge from your operational privacy and portability. Auditing ",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-30",
+  "wordCount": 1127,
+  "author": {
+    "@type": "Person",
+    "name": "Oliver Duval",
+    "url": "https://oliverduvalxx.github.io/oliver-duval/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Oliver Duval",
+    "url": "https://oliverduvalxx.github.io/oliver-duval/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://oliverduvalxx.github.io/oliver-duval/dossiers/principal-agent-asymmetry-software-trust/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hub",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dossiers",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/dossiers/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/dossiers/principal-agent-asymmetry-software-trust/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why are browser web apps generally safer than Electron desktop apps for AI tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Web browsers enforce strict OS sandboxing that blocks web apps from querying local hardware identifiers, disk encryption status, open ports, or local filesystems outside explicit user file selection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Principal-Agent Asymmetry in software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It describes the gap between a software vendor's internal incentives (anti-fraud margin control, data collection, platform lock-in) and the user's priorities (privacy, operational reliability, low switching cost)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does owning static HTML and JSON content protect creators and engineers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plain-text JSON/Markdown sources and static HTML builds carry zero vendor lock-in, cost $0/month to host across Cloudflare Pages or GitHub Pages, and can migrate between hosts in minutes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should capability be audited separately from vendor privacy policies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Policies can change overnight after acquisitions or leadership shifts, whereas technical privilege boundaries determine what a tool is physically capable of accessing on your machine."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="../../">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-text-col">
+          <span class="brand-title">Oliver Duval</span>
+          <span class="brand-sub">@oliver_duval</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="../../">Hub</a><a class="nav-link is-active" href="../../dossiers/">Dossiers</a><a class="nav-link" href="../../tools/">Tools</a><a class="nav-link" href="../../briefings/">Video Archive</a><a class="nav-link" href="../../about/">About</a><a class="nav-link is-lang" href="../../ar/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <article class="article-container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Hub</a><span>/</span><a href="../../dossiers/">Dossiers</a><span>/</span><span>Systems &amp; Privacy</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="kicker">GOVERNANCE &amp; SECURITY · DOSSIER 14</div>
+        <h1 class="article-h1">Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In</h1>
+        <p class="article-subtitle">Why rational corporate fraud controls quietly erode user sovereignty — and a practical risk framework for technical operators</p>
+        <div class="article-meta-row">
+          <span>By <strong>Oliver Duval</strong></span>
+          <span>Published 2026-12-29</span>
+          <span>1,127 words · 5 min read</span>
+        </div>
+      </header>
+
+      <section class="exec-summary-box" aria-label="Executive summary">
+        <h2>Executive Summary</h2>
+        <p>When you install a privileged desktop binary or build a core business pipeline on a closed cloud vendor, you enter a classic principal-agent relationship where the vendor&#x27;s internal loss-control incentives routinely diverge from your operational privacy and portability. Auditing software by capability rather than press statements protects your leverage before a silent policy shift locks you in.</p>
+      </section>
+
+      
+      
+      
+      <aside class="ad-slot" data-adsense-slot="article_top" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <div class="prose">
+        <h2>Why You Do Not Need Malice to Create Dangerous Asymmetry</h2>
+<p>Public debates over software privacy and AI governance almost always polarize into two unhelpful extremes: paranoid conspiracy theories on one side, and naive acceptance of corporate press releases on the other. A disciplined systems analyst rejects both and applies an older, cleaner lens from institutional economics: Principal-Agent Asymmetry.</p>
+<p>In a principal-agent relationship, you (the principal) grant an agent (the software vendor) privileged access to your workspace, data, or distribution channel to achieve a goal. Trouble begins because the agent optimizes its own objective function — margin protection, anti-fraud enforcement, model-training data accumulation, quarterly retention metrics, and liability minimization — while you absorb the unpriced downside of opacity, breach exposure, or sudden terms-of-service changes.</p>
+<p>Recent real-world incidents across late 2026 illustrate this pattern clearly without requiring cartoon villains. A leading AI desktop vendor shipped an encrypted runtime module capable of running over one hundred system queries thirty seconds after login to catch bulk account resellers. Another major AI provider experienced a security breach yet waited fifty days to notify affected users — after short-lived seven-day diagnostic logs had already expired. A major gaming platform updated its privacy terms to enable AI training with limited opt-out clarity and delayed notice. None of those moves felt reckless inside an internal vendor sprint; every single one transferred hidden governance risk directly onto end users.</p><h2>Capability Governs Risk — Policy Only Governs Today&#x27;s Mood</h2>
+<p>When evaluating any software client, cloud platform, or browser extension, enforce an ironclad security heuristic: audit physical technical capability first, and treat blog posts or privacy promises as secondary.</p>
+<p>Why? Because software permissions are durable architectural facts, whereas corporate policies change with a single executive reorganization, acquisition, or quarterly margin squeeze. If a signed desktop application runs with full local user privileges and downloads server-gated payloads at runtime, the enforcement boundary sits completely on the vendor&#x27;s side of the wire. Even when current live traffic only requests a narrow subset of benign anti-fraud signals, the dormant capability surface creates structural exposure whenever leadership priorities shift — or if the vendor&#x27;s own signing infrastructure is compromised.</p>
+      <aside class="ad-slot" data-adsense-slot="in_article_mid" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside><h2>The Privilege Ladder: Browser Sandbox vs. Local Open Code vs. Closed Binary</h2>
+<p>Practical security hygiene does not mean retreating to an air-gapped cabin with a typewriter. It means matching software privilege strictly to operational necessity using a three-tier Privilege Ladder.</p>
+<p>Tier 1 — Sandboxed Browser Clients: Whenever an AI tool, analytics dashboard, or collaborative workspace functions cleanly inside a modern web browser, prefer the browser tab over a native Electron desktop installer. Modern browser sandboxes enforce rigid OS isolation walls: a web page cannot silently enumerate your BitLocker encryption state, TPM keys, open local ports, hosts file modifications, or background desktop processes.</p>
+<p>Tier 2 — Auditable Local Open-Source / Stdlib Scripts: For local file processing, static site generation, PDF-to-Excel extraction, and scheduled automation, lean heavily on concise, transparent local scripts (such as pure Python 3.12 standard library tools) whose entire execution path sits visibly in plain text on your own machine with zero hidden telemetry or surprise cloud dependencies.</p>
+<p>Tier 3 — Isolated Privileged Binaries: When a specialized closed-source desktop binary is genuinely required for daily engineering work (CAD suites, simulation platforms, IDE toolchains), run it cleanly inside a dedicated OS user profile or bounded workspace isolated from unrelated financial credentials, personal keys, and confidential third-party archives.</p><h2>Vendor Lock-In and the Exit-Cost Tax</h2>
+<p>Telemetry is only half of principal-agent risk; the quieter half is Exit-Cost Lock-In. Platforms routinely subsidize initial adoption with generous free tiers, proprietary formats, and slick convenience features — then steadily raise prices, restrict API exports, or throttle organic reach once your historical content and audience live trapped inside their database.</p>
+<p>Notice why owned static HTML hubs, plain-text Markdown/JSON content repositories, and direct portable distribution channels (owned RSS feeds, downloadable PDFs, portable email lists, direct Telegram communities) remain timeless strategic assets. If a social algorithm throttles reach tomorrow or a SaaS platform triples its pricing next quarter, an operator who owns plain-text source files and static web architecture can redeploy onto a new host in ninety seconds with zero ransom paid.</p><h2>Running a Fifteen-Minute Quarterly Sovereignty Audit</h2>
+<p>Install a simple quarterly check across your five most critical work tools. For each tool, score three questions from one to five: (1) Could I export 100% of my historical data into open formats today in under thirty minutes? (2) If this vendor vanished or changed terms tomorrow, how many days until my operation runs cleanly on an alternative? (3) Does this tool hold broader local OS or network privileges than its core task strictly requires?</p>
+<p>Any tool scoring below eight out of fifteen becomes your single priority for gradual decoupling over the next ninety days. Calm, incremental architectural hygiene beats reactive panic every single time.</p>
+      </div>
+
+      
+        <section class="timeline-box" aria-label="Structured timeline">
+          <div class="kicker">CHRONOLOGY &amp; FIELD PROTOCOL</div>
+          <h2 style="margin:0;font-family:var(--font-serif);font-size:1.25rem;">Structured Timeline &amp; Milestones</h2>
+          <ol class="timeline-list"><li class="timeline-item"><div class="timeline-date">Layer 01</div><div class="timeline-event">Map the privilege boundary: classify every daily tool as Browser Sandbox, Local CLI/Script, or Privileged Desktop Binary.</div></li><li class="timeline-item"><div class="timeline-date">Layer 02</div><div class="timeline-event">Audit capability vs. stated policy: inspect whether server-gated binaries or silent auto-updaters can expand telemetry unilaterally.</div></li><li class="timeline-item"><div class="timeline-date">Layer 03</div><div class="timeline-event">Measure switching cost and data portability: verify open export formats (JSON, Markdown, CSV, standard SQL) before committing workflows.</div></li><li class="timeline-item"><div class="timeline-date">Layer 04</div><div class="timeline-event">Enforce profile isolation: separate sensitive credentials, SSH keys, and client NDAs from fast-changing experimental AI apps.</div></li><li class="timeline-item"><div class="timeline-date">Layer 05</div><div class="timeline-event">Re-audit terms quarterly: log silent opt-out removals, AI-training policy updates, and breach notification delays.</div></li></ol>
+        </section>
+      
+        <aside class="aff-box" aria-label="Companion interactive calculator">
+          <div class="kicker">INTERACTIVE COMPANION TOOL · FREE</div>
+          <h3 style="margin:4px 0 6px;font-size:1.06rem;">Run the Numbers Live: Project &amp; Career Risk/ROI Stress-Tester</h3>
+          <p style="margin:0 0 12px;color:var(--text-soft);font-size:0.90rem;">Model Bear, Base, and Bull payoffs, Outside-View Expected Value, Payback Months, Cost of Delay, and Downside Ruin Exposure against your reserves.</p>
+          <a class="btn-ghost" href="../../tools/risk-roi-stress-tester/">Launch Interactive Calculator →</a>
+        </aside>
+
+      <section class="cta-panel" aria-label="Contextual Gumroad toolkit">
+        <div class="kicker">MATCHED DIGITAL TOOLKIT · $9 · Digital</div>
+        <h3>The Second-Order Decision Toolkit</h3>
+        <p>Track assumptions, audit cognitive blind spots, weigh 2nd- and 3rd-order consequences, and calculate sunk-cost resets with live Excel formulas.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://4384095243518.gumroad.com/l/hyleqb?wanted=true" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_second_order_toolkit">Get the Toolkit →</a>
+          <a class="btn-ghost" href="../../downloads/second-order-decision-cheat-sheet.pdf" download>Free 1-Page PDF: Second-Order Decision Cheat Sheet</a>
+          <a class="btn-subtle" href="https://4384095243518.gumroad.com/subscribe" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_follow_dossier">Follow Free on Gumroad</a>
+        </div>
+      </section>
+
+      <section class="aff-box" aria-label="Telegram Free and VIP Vault">
+        <div class="kicker">TELEGRAM INTELLIGENCE VAULT</div>
+        <h3 style="margin:4px 0 6px;font-size:1.08rem;">Get Printable PDF Dossiers &amp; Audio Briefings Direct on Telegram</h3>
+        <p style="margin:0 0 14px;color:var(--text-soft);font-size:0.90rem;">Join the free public channel <strong>@OliverDuvalVault</strong> for weekly summaries, or unlock full printable PDF dossiers &amp; lossless podcast audio inside the VIP Vault.</p>
+        <div class="hero-actions">
+          <a class="btn-ghost" href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer" data-track-offer="tg_en_free">Join Free Vault (@OliverDuvalVault)</a>
+          <a class="btn-subtle" href="https://t.me/+Q-5PPI_uFu0wZGVk" target="_blank" rel="noopener noreferrer" data-track-offer="tg_en_vip">Access VIP Vault (250 Stars) →</a>
+        </div>
+      </section>
+
+      
+        <section class="faq-section" aria-label="Frequently asked questions">
+          <div class="kicker">PRIMARY QUESTIONS</div>
+          <h2 style="margin:0 0 14px;font-family:var(--font-serif);font-size:1.35rem;">Frequently Asked Questions</h2>
+          <details class="faq-item"><summary>Why are browser web apps generally safer than Electron desktop apps for AI tools?</summary><div class="faq-answer">Web browsers enforce strict OS sandboxing that blocks web apps from querying local hardware identifiers, disk encryption status, open ports, or local filesystems outside explicit user file selection.</div></details><details class="faq-item"><summary>What is Principal-Agent Asymmetry in software?</summary><div class="faq-answer">It describes the gap between a software vendor&#x27;s internal incentives (anti-fraud margin control, data collection, platform lock-in) and the user&#x27;s priorities (privacy, operational reliability, low switching cost).</div></details><details class="faq-item"><summary>How does owning static HTML and JSON content protect creators and engineers?</summary><div class="faq-answer">Plain-text JSON/Markdown sources and static HTML builds carry zero vendor lock-in, cost $0/month to host across Cloudflare Pages or GitHub Pages, and can migrate between hosts in minutes.</div></details><details class="faq-item"><summary>Why should capability be audited separately from vendor privacy policies?</summary><div class="faq-answer">Policies can change overnight after acquisitions or leadership shifts, whereas technical privilege boundaries determine what a tool is physically capable of accessing on your machine.</div></details>
+        </section>
+      
+      <aside class="ad-slot" data-adsense-slot="article_bottom" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <section class="section-block" style="margin-top:42px;">
+        <div class="section-head">
+          <div>
+            <div class="kicker">CONTINUE READING</div>
+            <h2 class="section-title">Related Dossiers &amp; Field Manuals</h2>
+          </div>
+          <div style="font-size:0.84rem;color:var(--muted);">Books: <a href="../../dossiers/book-the-quiet-frame/">The Quiet Frame</a> · <a href="../../dossiers/book-the-second-order-mind/">The Second-Order Mind</a></div>
+        </div>
+        <div class="grid-3">
+          <a class="card" href="../../dossiers/claude-desktop-umber-finch-deep-dive/">
+          <div class="card-meta"><span class="badge">Systems &amp; Privacy</span></div>
+          <h3 class="card-title">Inside &#x27;Umber Finch&#x27;: The Hidden 153-Query Scan Inside Claude Desktop</h3>
+          <p class="card-body">Thirty seconds after you log into a desktop AI app you already trust, a silent signal crosses the network. It carries a decryption key. Insi…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a><a class="card" href="../../dossiers/outside-view-base-rate-anchoring/">
+          <div class="card-meta"><span class="badge">Decision Frameworks</span></div>
+          <h3 class="card-title">Outside-View Anchoring: Why Reference-Class Forecasting Beats Narrative Confidence</h3>
+          <p class="card-body">Inside-view planning builds timelines and revenue projections from the specific story of your team, your unique edge, and your best-case seq…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a><a class="card" href="../../dossiers/second-order-consequence-ledger/">
+          <div class="card-meta"><span class="badge">Decision Frameworks</span></div>
+          <h3 class="card-title">The Consequence Ledger: Mapping First-, Second-, and Third-Order Effects Before You Commit</h3>
+          <p class="card-body">Most high-cost strategic errors look rational inside a 30-day window because human intuition prices immediate relief at a steep premium whil…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a>
+        </div>
+      </section>
+    </article>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Oliver Duval</h4>
+            <p>Primary-source dossiers on institutional deception, cognitive decision frameworks, free interactive calculators, and precision engineering toolkits.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Tools</h4>
+            <ul class="footer-links">
+              <li><a href="../../dossiers/">All Dossiers</a></li>
+              <li><a href="../../tools/second-order-matrix/">Second-Order Matrix</a></li>
+              <li><a href="../../tools/risk-roi-stress-tester/">Risk/ROI Stress-Tester</a></li>
+              <li><a href="../../tools/automation-roi-calculator/">Automation ROI Calculator</a></li>
+              <li><a href="../../briefings/">Video Briefings Archive</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Channels &amp; Vault</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.youtube.com/@oliverduval25" target="_blank" rel="noopener noreferrer">YouTube @oliverduval25</a></li>
+              <li><a href="https://www.tiktok.com/@oliver_duval" target="_blank" rel="noopener noreferrer">TikTok @oliver_duval</a></li>
+              <li><a href="https://www.spreaker.com/show/7771628" target="_blank" rel="noopener noreferrer">Spreaker Podcast</a></li>
+              <li><a href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer">Telegram Free Vault</a></li>
+              <li><a href="../../ar/">الأرشيف المفقود (Arabic RTL)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal &amp; Trust</h4>
+            <ul class="footer-links">
+              <li><a href="../../about/">About Oliver Duval</a></li>
+              <li><a href="../../contact/">Contact &amp; Studio Inquiries</a></li>
+              <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../../terms-of-service/">Terms of Service</a></li>
+              <li><a href="../../rss.xml">RSS Feed</a> · <a href="../../sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Oliver Duval · Independent Editorial &amp; Engineering Hub.</span>
+          <span>Zero heavy trackers · Built for fast, verifiable strategic judgment.</span>
+        </div>
+    </div>
+  </footer>
+  <script src="../../assets/hub.js"></script>
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  
+</body>
+</html>

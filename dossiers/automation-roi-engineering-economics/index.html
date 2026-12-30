@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage — Oliver Duval</title>
+  <meta name="description" content="Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing maintenance drag wh">
+  <meta name="author" content="Oliver Duval">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="p:domain_verify" content="b1675ae48a145f008c6f848c269a43e9"/>
+  <link rel="canonical" href="https://oliverduvalxx.github.io/oliver-duval/dossiers/automation-roi-engineering-economics/">
+  
+  <meta property="og:title" content="The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage — Oliver Duval">
+  <meta property="og:description" content="Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing maintenance drag wh">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/dossiers/automation-roi-engineering-economics/">
+  <meta property="og:site_name" content="Oliver Duval">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage — Oliver Duval">
+  <meta name="twitter:description" content="Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing maintenance drag wh">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Oliver Duval RSS" href="https://oliverduvalxx.github.io/oliver-duval/rss.xml">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191132378804462" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage",
+  "description": "Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing maintenance drag when upstream inputs drift, and error-rework costs that dwarf raw labor minutes. A rigorous Automation Economics model cal",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-30",
+  "wordCount": 1123,
+  "author": {
+    "@type": "Person",
+    "name": "Oliver Duval",
+    "url": "https://oliverduvalxx.github.io/oliver-duval/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Oliver Duval",
+    "url": "https://oliverduvalxx.github.io/oliver-duval/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://oliverduvalxx.github.io/oliver-duval/dossiers/automation-roi-engineering-economics/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hub",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dossiers",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/dossiers/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/dossiers/automation-roi-engineering-economics/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a healthy payback period for a custom workflow automation build?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For small teams and solo operators, target payback under 8 to 12 weeks (under 3 months). For enterprise or multi-team pipelines with high error-reduction value, payback under 6 months delivers strong compounding ROI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much monthly maintenance time should I budget for an automated script?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Budget 5% to 10% of initial build hours per month for stable file/API workflows, and 15% to 25% per month for workflows touching external web interfaces or unstandardized vendor formats."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is local Python better than paid SaaS automation tools like Zapier or Make?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Local Python excels when processing sensitive files (PDFs, Excel ledgers, CAD/MATLAB outputs), handling high volume without per-task billing, running offline/low-RAM batch jobs, or requiring deterministic version-controlled logic."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should error cost be included in an automation ROI calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Human data-entry mistakes carry outsized downstream reconciliation, compliance, and client-trust penalties. Eliminating recurring manual errors often delivers more real dollar value than raw labor-minute savings."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="../../">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-text-col">
+          <span class="brand-title">Oliver Duval</span>
+          <span class="brand-sub">@oliver_duval</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="../../">Hub</a><a class="nav-link is-active" href="../../dossiers/">Dossiers</a><a class="nav-link" href="../../tools/">Tools</a><a class="nav-link" href="../../briefings/">Video Archive</a><a class="nav-link" href="../../about/">About</a><a class="nav-link is-lang" href="../../ar/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <article class="article-container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Hub</a><span>/</span><a href="../../dossiers/">Dossiers</a><span>/</span><span>Systems &amp; Engineering</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="kicker">AUTOMATION ECONOMICS · DOSSIER 12</div>
+        <h1 class="article-h1">The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage</h1>
+        <p class="article-subtitle">Why half of &#x27;time-saving&#x27; scripts lose money in year one — and the exact ROI model that separates compounding leverage from busywork</p>
+        <div class="article-meta-row">
+          <span>By <strong>Oliver Duval</strong></span>
+          <span>Published 2026-12-27</span>
+          <span>1,123 words · 5 min read</span>
+        </div>
+      </header>
+
+      <section class="exec-summary-box" aria-label="Executive summary">
+        <h2>Executive Summary</h2>
+        <p>Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing maintenance drag when upstream inputs drift, and error-rework costs that dwarf raw labor minutes. A rigorous Automation Economics model calculates exact payback weeks, net 3-year value, and when to simplify a workflow before writing a single line of code.</p>
+      </section>
+
+      
+      
+      
+      <aside class="ad-slot" data-adsense-slot="article_top" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <div class="prose">
+        <h2>The Naive Automation Trap: Ignoring Maintenance Drag</h2>
+<p>Every technical operator knows the famous XKCD chart comparing how often you run a task against how much time you can afford to spend automating it. It is clever, memorable — and dangerously incomplete for production operations. Why? Because it assumes an automated script runs effortlessly forever at zero ongoing cost once deployed.</p>
+<p>In real organizations, every piece of automation you ship becomes a living subsystem with recurring maintenance rent. Upstream vendors tweak PDF invoice layouts. Web portals rename CSS selectors. Operating system updates shift local paths. Colleagues paste unexpected date formats or broken Arabic characters into input folders. If a script saves you three hours per month in manual work, yet consumes two and a half hours per month in brittle debugging and exception fixes, your net savings is thirty minutes — pushing a twenty-hour build&#x27;s true payback past three full years.</p>
+<p>True automation leverage is never measured by how impressive a pipeline looks on launch day. It is measured by Net Time Reclaimed and Error Risk Eliminated after subtracting both upfront build capital and realistic monthly maintenance drag.</p><h2>The Hidden Multiplier: Error-Rework Cost vs. Raw Minutes Saved</h2>
+<p>While naive builders underestimate maintenance drag, business managers frequently make the opposite mistake: they evaluate automation strictly on raw hourly clerical wages while ignoring the catastrophic tail cost of human copy-paste errors.</p>
+<p>Consider a finance or operations desk manually re-keying sixty multi-page Arabic and English supplier invoices from PDFs into an Excel ledger every week. Even at a modest loaded labor rate, manual entry looks cheap on paper. Now measure the true rework cost: a single transposed digit, duplicated invoice row, or broken static SUM range forces hours of month-end reconciliation, triggers incorrect VAT filings, delays vendor payments, or embarrasses leadership inside an executive audit.</p>
+<p>When you include Expected Error Cost = (Annual Runs * Error Rate * Average Cost per Error Remediation), the ROI profile flips overnight. Deterministic Python extraction with automated deduplication, input validation assertions, and live Excel formulas does not merely work twenty times faster than manual re-keying — it collapses variance to near zero, turning an anxiety-prone weekly bottleneck into a predictable, auditable one-click command.</p>
+      <aside class="ad-slot" data-adsense-slot="in_article_mid" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside><h2>Simplify First, Automate Second: Deleting Complexity Before Coding</h2>
+<p>Automating a messy, over-complicated process simply produces automated chaos at higher velocity. Before writing a single Python function or Make.com scenario, run a ten-minute Deletion Audit on the manual workflow.</p>
+<p>Ask three ruthless questions: First, which steps exist solely because of legacy habits rather than actual downstream consumption? (Countless teams spend hours formatting weekly reports nobody opens.) Second, can we standardize the upstream input at zero cost instead of writing 400 lines of fragile parsing heuristics? Asking suppliers or team members to drop files into one predictable folder naming convention cuts code complexity in half immediately. Third, does this workflow need a bloated cloud orchestration stack with monthly per-operation fees, or will a 150-line zero-dependency local Python script running on a native Windows Scheduled Task deliver 99.9% reliability at $0/month recurring overhead?</p><h2>The Four-Quadrant Automation Priority Matrix</h2>
+<p>To allocate scarce engineering hours cleanly, plot candidate workflows across two axes: Payback Speed (months to recover build cost) and Maintenance Stability (how rarely upstream formats change).</p>
+<p>Quadrant 1 — High Stability, Fast Payback (&lt; 3 months): Automated static site builds, standardized PDF-to-Excel invoice pipelines, MATLAB batch plotting &amp; metric CSV exporters, scheduled backup/sync scripts. Build these immediately; they compound every week with minimal maintenance.</p>
+<p>Quadrant 2 — High Stability, Medium Payback (3–9 months): Reusable internal libraries, bilingual presentation generators, automated analytics ingestion. Worth building when shared across multiple clients or repeated quarterly.</p>
+<p>Quadrant 3 — Low Stability, High Frequency (brittle UI scrapers on constantly shifting third-party portals): Proceed with extreme caution. Isolate selectors in config files, enforce strict logging and fail-closed safety guards, and budget explicit monthly maintenance hours before committing.</p>
+<p>Quadrant 4 — Low Frequency, High Complexity (annual bespoke formatting tasks): Do not automate. Write a clean 1-page checklist and execute manually.</p><h2>Designing Zero-Touch Pipelines That Survive Unattended Execution</h2>
+<p>The leap from a clever personal script to a production revenue engine comes down to four unglamorous engineering habits: idempotency, atomic writes, bounded logging, and zero-dependency resilience.</p>
+<p>Idempotency means running your sync or build script five times in a row produces the exact same clean state without duplicating records, double-posting content, or corrupting output folders. Atomic writes prevent partial broken files if power drops mid-run. Bounded logs write clean timestamps and pass/fail summaries to a single inspectable log file without filling disk drives or spawning annoying interactive console pop-ups. And favoring native standard libraries on low-RAM hardware ensures your automation runs quietly at 04:30 AM every morning for years without waking you up.</p>
+      </div>
+
+      
+        <section class="timeline-box" aria-label="Structured timeline">
+          <div class="kicker">CHRONOLOGY &amp; FIELD PROTOCOL</div>
+          <h2 style="margin:0;font-family:var(--font-serif);font-size:1.25rem;">Structured Timeline &amp; Milestones</h2>
+          <ol class="timeline-list"><li class="timeline-item"><div class="timeline-date">Audit 01</div><div class="timeline-event">Measure true manual baseline: runs/year x minutes/run x loaded hourly rate + error rework cost.</div></li><li class="timeline-item"><div class="timeline-date">Audit 02</div><div class="timeline-event">Simplify before automating: eliminate redundant columns, manual approvals, and inconsistent source formats first.</div></li><li class="timeline-item"><div class="timeline-date">Audit 03</div><div class="timeline-event">Estimate build cost realistically (multiply naive coding hours by 1.4x for edge cases, logging, and handoff docs).</div></li><li class="timeline-item"><div class="timeline-date">Audit 04</div><div class="timeline-event">Price monthly Maintenance Drag and recurring API/cloud fees honestly against gross monthly savings.</div></li><li class="timeline-item"><div class="timeline-date">Audit 05</div><div class="timeline-event">Prioritize automations with payback under 12 weeks and error-elimination upside — skip brittle sub-hourly edge tasks.</div></li></ol>
+        </section>
+      
+        <aside class="aff-box" aria-label="Companion interactive calculator">
+          <div class="kicker">INTERACTIVE COMPANION TOOL · FREE</div>
+          <h3 style="margin:4px 0 6px;font-size:1.06rem;">Run the Numbers Live: Engineering &amp; Workflow Automation ROI Calculator</h3>
+          <p style="margin:0 0 12px;color:var(--text-soft);font-size:0.90rem;">Compute annual hours reclaimed, manual error-rework savings, maintenance drag, exact payback weeks, and a live 24-month cumulative cashflow curve.</p>
+          <a class="btn-ghost" href="../../tools/automation-roi-calculator/">Launch Interactive Calculator →</a>
+        </aside>
+
+      <section class="cta-panel" aria-label="Contextual Gumroad toolkit">
+        <div class="kicker">MATCHED DIGITAL TOOLKIT · $15 · Code Pack</div>
+        <h3>Engineering Automation Starter Pack</h3>
+        <p>Built for students &amp; engineers: documented PID step/Bode tuning script plus a reusable Arabic/English RTL-safe PDF-to-Excel converter.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://4384095243518.gumroad.com/l/igddcv?wanted=true" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_engineering_starter_pack">Get the Starter Pack →</a>
+          <a class="btn-ghost" href="../../downloads/automation-roi-blueprint.pdf" download>Free 1-Page PDF: Automation ROI Blueprint</a>
+          <a class="btn-subtle" href="https://4384095243518.gumroad.com/subscribe" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_follow_dossier">Follow Free on Gumroad</a>
+        </div>
+      </section>
+
+      <section class="aff-box" aria-label="Telegram Free and VIP Vault">
+        <div class="kicker">TELEGRAM INTELLIGENCE VAULT</div>
+        <h3 style="margin:4px 0 6px;font-size:1.08rem;">Get Printable PDF Dossiers &amp; Audio Briefings Direct on Telegram</h3>
+        <p style="margin:0 0 14px;color:var(--text-soft);font-size:0.90rem;">Join the free public channel <strong>@OliverDuvalVault</strong> for weekly summaries, or unlock full printable PDF dossiers &amp; lossless podcast audio inside the VIP Vault.</p>
+        <div class="hero-actions">
+          <a class="btn-ghost" href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer" data-track-offer="tg_en_free">Join Free Vault (@OliverDuvalVault)</a>
+          <a class="btn-subtle" href="https://t.me/+Q-5PPI_uFu0wZGVk" target="_blank" rel="noopener noreferrer" data-track-offer="tg_en_vip">Access VIP Vault (250 Stars) →</a>
+        </div>
+      </section>
+
+      
+        <section class="faq-section" aria-label="Frequently asked questions">
+          <div class="kicker">PRIMARY QUESTIONS</div>
+          <h2 style="margin:0 0 14px;font-family:var(--font-serif);font-size:1.35rem;">Frequently Asked Questions</h2>
+          <details class="faq-item"><summary>What is a healthy payback period for a custom workflow automation build?</summary><div class="faq-answer">For small teams and solo operators, target payback under 8 to 12 weeks (under 3 months). For enterprise or multi-team pipelines with high error-reduction value, payback under 6 months delivers strong compounding ROI.</div></details><details class="faq-item"><summary>How much monthly maintenance time should I budget for an automated script?</summary><div class="faq-answer">Budget 5% to 10% of initial build hours per month for stable file/API workflows, and 15% to 25% per month for workflows touching external web interfaces or unstandardized vendor formats.</div></details><details class="faq-item"><summary>When is local Python better than paid SaaS automation tools like Zapier or Make?</summary><div class="faq-answer">Local Python excels when processing sensitive files (PDFs, Excel ledgers, CAD/MATLAB outputs), handling high volume without per-task billing, running offline/low-RAM batch jobs, or requiring deterministic version-controlled logic.</div></details><details class="faq-item"><summary>Why should error cost be included in an automation ROI calculation?</summary><div class="faq-answer">Human data-entry mistakes carry outsized downstream reconciliation, compliance, and client-trust penalties. Eliminating recurring manual errors often delivers more real dollar value than raw labor-minute savings.</div></details>
+        </section>
+      
+      <aside class="ad-slot" data-adsense-slot="article_bottom" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <section class="section-block" style="margin-top:42px;">
+        <div class="section-head">
+          <div>
+            <div class="kicker">CONTINUE READING</div>
+            <h2 class="section-title">Related Dossiers &amp; Field Manuals</h2>
+          </div>
+          <div style="font-size:0.84rem;color:var(--muted);">Books: <a href="../../dossiers/book-the-quiet-frame/">The Quiet Frame</a> · <a href="../../dossiers/book-the-second-order-mind/">The Second-Order Mind</a></div>
+        </div>
+        <div class="grid-3">
+          <a class="card" href="../../dossiers/pid-control-loops-in-organizational-systems/">
+          <div class="card-meta"><span class="badge">Systems &amp; Engineering</span></div>
+          <h3 class="card-title">Feedback Loops and PID Control: Why Over-Damped Teams Stall and Under-Damped Teams Oscillate</h3>
+          <p class="card-body">Every closed-loop control engineer knows that pushing a physical plant harder does not automatically make it converge faster — excessive pro…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a><a class="card" href="../../dossiers/bilingual-rtl-document-engineering/">
+          <div class="card-meta"><span class="badge">Systems &amp; Engineering</span></div>
+          <h3 class="card-title">Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption</h3>
+          <p class="card-body">Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster:…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a><a class="card" href="../../dossiers/oak-ridge-compartmentalized-engineering/">
+          <div class="card-meta"><span class="badge">Declassified Archives</span></div>
+          <h3 class="card-title">The Secret City of Oak Ridge: Industrial Scale, Compartmentalization, and Information Silos</h3>
+          <p class="card-body">Between 1943 and 1945, the U.S. government constructed a sprawling industrial city of 75,000 residents in eastern Tennessee that appeared on…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a>
+        </div>
+      </section>
+    </article>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Oliver Duval</h4>
+            <p>Primary-source dossiers on institutional deception, cognitive decision frameworks, free interactive calculators, and precision engineering toolkits.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Tools</h4>
+            <ul class="footer-links">
+              <li><a href="../../dossiers/">All Dossiers</a></li>
+              <li><a href="../../tools/second-order-matrix/">Second-Order Matrix</a></li>
+              <li><a href="../../tools/risk-roi-stress-tester/">Risk/ROI Stress-Tester</a></li>
+              <li><a href="../../tools/automation-roi-calculator/">Automation ROI Calculator</a></li>
+              <li><a href="../../briefings/">Video Briefings Archive</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Channels &amp; Vault</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.youtube.com/@oliverduval25" target="_blank" rel="noopener noreferrer">YouTube @oliverduval25</a></li>
+              <li><a href="https://www.tiktok.com/@oliver_duval" target="_blank" rel="noopener noreferrer">TikTok @oliver_duval</a></li>
+              <li><a href="https://www.spreaker.com/show/7771628" target="_blank" rel="noopener noreferrer">Spreaker Podcast</a></li>
+              <li><a href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer">Telegram Free Vault</a></li>
+              <li><a href="../../ar/">الأرشيف المفقود (Arabic RTL)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal &amp; Trust</h4>
+            <ul class="footer-links">
+              <li><a href="../../about/">About Oliver Duval</a></li>
+              <li><a href="../../contact/">Contact &amp; Studio Inquiries</a></li>
+              <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../../terms-of-service/">Terms of Service</a></li>
+              <li><a href="../../rss.xml">RSS Feed</a> · <a href="../../sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Oliver Duval · Independent Editorial &amp; Engineering Hub.</span>
+          <span>Zero heavy trackers · Built for fast, verifiable strategic judgment.</span>
+        </div>
+    </div>
+  </footer>
+  <script src="../../assets/hub.js"></script>
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  
+</body>
+</html>

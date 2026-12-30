@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Second-Order Consequence &amp; Decision Matrix Calculator — Oliver Duval</title>
+  <meta name="description" content="Free browser calculator scoring options across immediate relief, 6-12 month adaptation, and 3-year compounding leverage.">
+  <meta name="author" content="Oliver Duval">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="p:domain_verify" content="b1675ae48a145f008c6f848c269a43e9"/>
+  <link rel="canonical" href="https://oliverduvalxx.github.io/oliver-duval/tools/second-order-matrix/">
+  
+  <meta property="og:title" content="Second-Order Consequence &amp; Decision Matrix Calculator — Oliver Duval">
+  <meta property="og:description" content="Free browser calculator scoring options across immediate relief, 6-12 month adaptation, and 3-year compounding leverage.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/tools/second-order-matrix/">
+  <meta property="og:site_name" content="Oliver Duval">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Second-Order Consequence &amp; Decision Matrix Calculator — Oliver Duval">
+  <meta name="twitter:description" content="Free browser calculator scoring options across immediate relief, 6-12 month adaptation, and 3-year compounding leverage.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Oliver Duval RSS" href="https://oliverduvalxx.github.io/oliver-duval/rss.xml">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191132378804462" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Second-Order Consequence & Decision Matrix Calculator",
+  "description": "Free browser calculator scoring options across immediate relief, 6-12 month adaptation, and 3-year compounding leverage.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://oliverduvalxx.github.io/oliver-duval/tools/second-order-matrix/"
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="../../">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-text-col">
+          <span class="brand-title">Oliver Duval</span>
+          <span class="brand-sub">@oliver_duval</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="../../">Hub</a><a class="nav-link" href="../../dossiers/">Dossiers</a><a class="nav-link is-active" href="../../tools/">Tools</a><a class="nav-link" href="../../briefings/">Video Archive</a><a class="nav-link" href="../../about/">About</a><a class="nav-link is-lang" href="../../ar/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Hub</a><span>/</span><a href="../../tools/">Tools</a><span>/</span><span>Second-Order Matrix</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="kicker">INTERACTIVE CALCULATOR · DECISION ARCHITECTURE</div>
+        <h1 class="article-h1">Second-Order Consequence &amp; Decision Matrix Calculator</h1>
+        <p class="article-subtitle">Score competing options across Immediate Relief (20%), 6–12 Month Adaptation (40%), and 3-Year Compounding Leverage (40%) — and catch First-Order Traps before you commit.</p>
+      </header>
+
+      <div class="preset-row" aria-label="Scenario presets">
+        <button type="button" class="pill-btn is-active" data-preset="career">Preset: Career Pivot vs. Stay</button>
+        <button type="button" class="pill-btn" data-preset="saas">Preset: Build Custom vs. Buy SaaS</button>
+        <button type="button" class="pill-btn" data-preset="pricing">Preset: Quick Discount vs. Value Hold</button>
+      </div>
+
+      <div class="tool-grid">
+        <section class="tool-panel" aria-label="Decision options input">
+          <h2>1. Configure Competing Options</h2>
+          <div id="options-list"></div>
+          <div class="tool-actions">
+            <button type="button" class="btn-ghost" id="btn-add-opt">+ Add Option (Max 5)</button>
+            <button type="button" class="btn-subtle" id="btn-reset-opt">Reset Preset</button>
+          </div>
+        </section>
+
+        <section class="tool-panel" aria-label="Live decision analysis">
+          <h2>2. Horizon Verdict &amp; Visual Breakdown</h2>
+          <div class="verdict-banner" id="som-verdict">Adjust scores to compute the winning horizon-weighted choice.</div>
+          <div class="kpi-grid">
+            <div class="kpi-card is-good">
+              <div class="kpi-k">Top Ranked Option</div>
+              <div class="kpi-v" id="kpi-winner">—</div>
+              <div class="kpi-note" id="kpi-winner-score">Weighted Index</div>
+            </div>
+            <div class="kpi-card" id="kpi-trap-card">
+              <div class="kpi-k">First-Order Traps Flagged</div>
+              <div class="kpi-v" id="kpi-traps">0</div>
+              <div class="kpi-note">High O1 (+3+) but Negative O3</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap">
+            <svg id="som-chart" viewBox="0 0 560 250" role="img" aria-label="Horizon score comparison chart"></svg>
+          </div>
+
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Option</th>
+                <th>O1 (20%)</th>
+                <th>O2 (40%)</th>
+                <th>O3 (40%)</th>
+                <th>Rev.</th>
+                <th>Index</th>
+              </tr>
+            </thead>
+            <tbody id="som-table-body"></tbody>
+          </table>
+
+          <div class="tool-actions">
+            <button type="button" class="btn-gold" id="btn-copy-summary">Copy Executive Brief</button>
+            <button type="button" class="btn-ghost" id="btn-share-url">Copy Shareable Link</button>
+            <button type="button" class="btn-subtle" onclick="window.print()">Print / Save PDF</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="cta-panel" aria-label="Recommended toolkit">
+        <div class="kicker">UPGRADE YOUR DECISION SYSTEM · $9 DIGITAL DOWNLOAD</div>
+        <h3>Want the Full 5-Tab Excel Decision Journal, 9-Point Bias Audit &amp; Printable Desk Card?</h3>
+        <p><strong>The Second-Order Decision Toolkit</strong> packages this exact 20/40/40 Consequence Ledger inside a zero-macro Excel &amp; Google Sheets workbook with automatic Expected Value, Sunk-Cost Reset Break-Even Calculator, Brier Score Calibration Log, and a 1-page printable A4 Field Reference Card.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://4384095243518.gumroad.com/l/hyleqb?wanted=true" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener noreferrer" data-track-offer="tool_second_order_cta">Get The Second-Order Decision Toolkit ($9) →</a>
+          <a class="btn-ghost" href="../../downloads/second-order-decision-cheat-sheet.pdf" download>Download Free 1-Page PDF Cheat Sheet</a>
+          <a class="btn-subtle" href="https://4384095243518.gumroad.com/subscribe" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_follow_tool1">Follow Free on Gumroad</a>
+        </div>
+      </section>
+    </div>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Oliver Duval</h4>
+            <p>Primary-source dossiers on institutional deception, cognitive decision frameworks, free interactive calculators, and precision engineering toolkits.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Tools</h4>
+            <ul class="footer-links">
+              <li><a href="../../dossiers/">All Dossiers</a></li>
+              <li><a href="../../tools/second-order-matrix/">Second-Order Matrix</a></li>
+              <li><a href="../../tools/risk-roi-stress-tester/">Risk/ROI Stress-Tester</a></li>
+              <li><a href="../../tools/automation-roi-calculator/">Automation ROI Calculator</a></li>
+              <li><a href="../../briefings/">Video Briefings Archive</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Channels &amp; Vault</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.youtube.com/@oliverduval25" target="_blank" rel="noopener noreferrer">YouTube @oliverduval25</a></li>
+              <li><a href="https://www.tiktok.com/@oliver_duval" target="_blank" rel="noopener noreferrer">TikTok @oliver_duval</a></li>
+              <li><a href="https://www.spreaker.com/show/7771628" target="_blank" rel="noopener noreferrer">Spreaker Podcast</a></li>
+              <li><a href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer">Telegram Free Vault</a></li>
+              <li><a href="../../ar/">الأرشيف المفقود (Arabic RTL)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal &amp; Trust</h4>
+            <ul class="footer-links">
+              <li><a href="../../about/">About Oliver Duval</a></li>
+              <li><a href="../../contact/">Contact &amp; Studio Inquiries</a></li>
+              <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../../terms-of-service/">Terms of Service</a></li>
+              <li><a href="../../rss.xml">RSS Feed</a> · <a href="../../sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Oliver Duval · Independent Editorial &amp; Engineering Hub.</span>
+          <span>Zero heavy trackers · Built for fast, verifiable strategic judgment.</span>
+        </div>
+    </div>
+  </footer>
+  <script src="../../assets/hub.js"></script>
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script>
+(function () {
+  var PRESETS = {
+    career: [
+      { name: "Stay in Stagnant Role (Safe Cash)", o1: 4, o2: -1, o3: -4, rev: 7 },
+      { name: "Build Productized Side Practice First", o1: -1, o2: 3, o3: 5, rev: 9 },
+      { name: "Abrupt Quit Without Runway", o1: 2, o2: -3, o3: 1, rev: 2 }
+    ],
+    saas: [
+      { name: "Patch Legacy Spreadsheet Manually", o1: 4, o2: -2, o3: -4, rev: 8 },
+      { name: "Build Clean Local Python Pipeline", o1: -2, o2: 4, o3: 5, rev: 8 },
+      { name: "Lock Into Expensive Enterprise SaaS", o1: 3, o2: 1, o3: -2, rev: 3 }
+    ],
+    pricing: [
+      { name: "Slash Prices 40% to Close Today", o1: 5, o2: -3, o3: -5, rev: 4 },
+      { name: "Hold Price + Add Phased Scope Option", o1: 0, o2: 4, o3: 5, rev: 8 },
+      { name: "Pause Outreach to Redesign Brand", o1: -2, o2: -1, o3: 1, rev: 7 }
+    ]
+  };
+
+  var state = JSON.parse(JSON.stringify(PRESETS.career));
+  var activePreset = "career";
+
+  function loadFromHash() {
+    if (location.hash && location.hash.indexOf("#state=") === 0) {
+      try {
+        var decoded = JSON.parse(decodeURIComponent(location.hash.slice(7)));
+        if (Array.isArray(decoded) && decoded.length >= 1 && decoded.length <= 5) {
+          state = decoded.map(function (o) {
+            return {
+              name: String(o.name || "Option").slice(0, 60),
+              o1: Math.max(-5, Math.min(5, Number(o.o1) || 0)),
+              o2: Math.max(-5, Math.min(5, Number(o.o2) || 0)),
+              o3: Math.max(-5, Math.min(5, Number(o.o3) || 0)),
+              rev: Math.max(1, Math.min(10, Number(o.rev) || 5))
+            };
+          });
+        }
+      } catch (e) {}
+    }
+  }
+
+  function calcScore(o) {
+    var weighted = (o.o1 * 0.20) + (o.o2 * 0.40) + (o.o3 * 0.40);
+    var revBonus = (o.rev - 5) * 0.08;
+    return Number((weighted + revBonus).toFixed(2));
+  }
+
+  function isTrap(o) {
+    return o.o1 >= 3 && o.o3 <= -2;
+  }
+
+  function renderInputs() {
+    var wrap = document.getElementById("options-list");
+    wrap.innerHTML = "";
+    state.forEach(function (opt, idx) {
+      var card = document.createElement("div");
+      card.className = "option-card";
+      card.innerHTML =
+        '<div class="option-head">' +
+          '<input class="tool-input" type="text" value="' + opt.name.replace(/"/g, "&quot;") + '" data-i="' + idx + '" data-k="name" aria-label="Option name">' +
+          (state.length > 2 ? '<button type="button" class="btn-subtle" data-del="' + idx + '" style="padding:7px 10px;">✕</button>' : '') +
+        '</div>' +
+        '<div class="option-sliders">' +
+          sliderHtml(idx, "o1", "Order 1 (0–30d)", opt.o1, -5, 5) +
+          sliderHtml(idx, "o2", "Order 2 (3–12m)", opt.o2, -5, 5) +
+          sliderHtml(idx, "o3", "Order 3 (1–3yr)", opt.o3, -5, 5) +
+          sliderHtml(idx, "rev", "Reversibility (1–10)", opt.rev, 1, 10) +
+        '</div>';
+      wrap.appendChild(card);
+    });
+
+    wrap.querySelectorAll("input").forEach(function (inp) {
+      inp.addEventListener("input", function () {
+        var i = parseInt(inp.getAttribute("data-i"), 10);
+        var k = inp.getAttribute("data-k");
+        state[i][k] = k === "name" ? inp.value : Number(inp.value);
+        if (k !== "name") {
+          var lbl = inp.parentElement.querySelector(".field-val");
+          if (lbl) lbl.textContent = (state[i][k] > 0 && k !== "rev" ? "+" : "") + state[i][k];
+        }
+        renderResults();
+      });
+    });
+
+    wrap.querySelectorAll("[data-del]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var i = parseInt(btn.getAttribute("data-del"), 10);
+        state.splice(i, 1);
+        renderInputs();
+        renderResults();
+      });
+    });
+  }
+
+  function sliderHtml(idx, key, label, val, min, max) {
+    var disp = (val > 0 && key !== "rev" ? "+" : "") + val;
+    return '<div class="field-group" style="margin-bottom:4px;">' +
+      '<div class="field-label"><span>' + label + '</span><span class="field-val">' + disp + '</span></div>' +
+      '<input class="tool-range" type="range" min="' + min + '" max="' + max + '" step="1" value="' + val + '" data-i="' + idx + '" data-k="' + key + '">' +
+    '</div>';
+  }
+
+  function renderResults() {
+    var scored = state.map(function (o, i) {
+      return { idx: i, opt: o, score: calcScore(o), trap: isTrap(o) };
+    }).sort(function (a, b) { return b.score - a.score; });
+
+    var top = scored[0];
+    var traps = scored.filter(function (x) { return x.trap; });
+
+    document.getElementById("kpi-winner").textContent = top.opt.name.slice(0, 26);
+    document.getElementById("kpi-winner-score").textContent = "Horizon Index: " + (top.score >= 0 ? "+" : "") + top.score.toFixed(2) + " / 5.40";
+    document.getElementById("kpi-traps").textContent = String(traps.length);
+
+    var trapCard = document.getElementById("kpi-trap-card");
+    trapCard.className = "kpi-card " + (traps.length > 0 ? "is-danger" : "is-good");
+
+    var verdict = document.getElementById("som-verdict");
+    if (traps.length > 0) {
+      verdict.className = "verdict-banner is-danger";
+      verdict.innerHTML = "<strong>First-Order Trap Detected:</strong> \"" + traps[0].opt.name.replace(/</g, "&lt;") + "\" scores high on immediate relief (+" + traps[0].opt.o1 + ") but erodes 3-year leverage (" + traps[0].opt.o3 + "). <strong>Recommended Move:</strong> \"" + top.opt.name.replace(/</g, "&lt;") + "\" (" + (top.score >= 0 ? "+" : "") + top.score.toFixed(2) + ").";
+    } else if (top.opt.rev <= 3) {
+      verdict.className = "verdict-banner";
+      verdict.innerHTML = "<strong>Low-Reversibility Caution:</strong> \"" + top.opt.name.replace(/</g, "&lt;") + "\" leads at " + (top.score >= 0 ? "+" : "") + top.score.toFixed(2) + ", but Reversibility is only " + top.opt.rev + "/10. Run a bounded pilot before full lock-in.";
+    } else {
+      verdict.className = "verdict-banner is-good";
+      verdict.innerHTML = "<strong>Clear Compounding Winner:</strong> \"" + top.opt.name.replace(/</g, "&lt;") + "\" leads across weighted horizons (" + (top.score >= 0 ? "+" : "") + top.score.toFixed(2) + ") with healthy reversibility (" + top.opt.rev + "/10).";
+    }
+
+    // Table
+    var tbody = document.getElementById("som-table-body");
+    tbody.innerHTML = scored.map(function (row) {
+      var o = row.opt;
+      var flag = row.trap ? ' <span class="badge" style="color:#F59A9A;border-color:#B83B3B;">TRAP</span>' : "";
+      return "<tr><td>" + o.name.replace(/</g, "&lt;") + flag + "</td><td>" + fmt(o.o1) + "</td><td>" + fmt(o.o2) + "</td><td>" + fmt(o.o3) + "</td><td>" + o.rev + "/10</td><td><strong>" + fmt(row.score) + "</strong></td></tr>";
+    }).join("");
+
+    // Live SVG Horizontal Bar Chart (centered at 0)
+    var svg = document.getElementById("som-chart");
+    var rowH = 44;
+    var topPad = 24;
+    var h = Math.max(190, topPad + scored.length * rowH + 20);
+    svg.setAttribute("viewBox", "0 0 560 " + h);
+    var zeroX = 330;
+    var scale = 34; // 5.5 * 34 = 187px
+    var parts = [
+      '<line x1="' + zeroX + '" y1="14" x2="' + zeroX + '" y2="' + (h - 14) + '" stroke="#44404A" stroke-width="1.5" stroke-dasharray="4 3"/>',
+      '<text x="' + zeroX + '" y="12" fill="#A9A297" font-size="10" text-anchor="middle">0.0 Neutral</text>',
+      '<text x="' + (zeroX + 170) + '" y="12" fill="#3FA87B" font-size="10" text-anchor="end">+5.0 Compounding</text>',
+      '<text x="' + (zeroX - 165) + '" y="12" fill="#B83B3B" font-size="10" text-anchor="start">-5.0 Drag</text>'
+    ];
+    scored.forEach(function (row, idx) {
+      var y = topPad + idx * rowH;
+      var w = Math.abs(row.score) * scale;
+      var x = row.score >= 0 ? zeroX : zeroX - w;
+      var col = row.trap ? "#B83B3B" : (row.score >= 0 ? (idx === 0 ? "#C8A96A" : "#3FA87B") : "#9E4A4A");
+      var lbl = row.opt.name.length > 22 ? row.opt.name.slice(0, 21) + "…" : row.opt.name;
+      parts.push('<text x="8" y="' + (y + 20) + '" fill="#F4F0E8" font-size="11.5" font-weight="600">' + lbl.replace(/</g, "&lt;") + '</text>');
+      parts.push('<rect x="' + x.toFixed(1) + '" y="' + (y + 6) + '" width="' + Math.max(3, w).toFixed(1) + '" height="20" rx="5" fill="' + col + '"/>');
+      var txtX = row.score >= 0 ? (x + Math.max(3, w) + 6) : (x - 6);
+      var anchor = row.score >= 0 ? "start" : "end";
+      parts.push('<text x="' + txtX.toFixed(1) + '" y="' + (y + 20) + '" fill="#E4CB93" font-size="11" font-weight="700" text-anchor="' + anchor + '">' + fmt(row.score) + '</text>');
+    });
+    svg.innerHTML = parts.join("");
+  }
+
+  function fmt(v) { return (v > 0 ? "+" : "") + Number(v).toFixed(Number.isInteger(v) ? 0 : 2); }
+
+  document.querySelectorAll("[data-preset]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activePreset = btn.getAttribute("data-preset");
+      state = JSON.parse(JSON.stringify(PRESETS[activePreset]));
+      document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      renderInputs();
+      renderResults();
+    });
+  });
+
+  document.getElementById("btn-add-opt").addEventListener("click", function () {
+    if (state.length >= 5) { window.ODToast("Maximum 5 options reached."); return; }
+    state.push({ name: "Option " + (state.length + 1), o1: 0, o2: 1, o3: 2, rev: 6 });
+    renderInputs();
+    renderResults();
+  });
+
+  document.getElementById("btn-reset-opt").addEventListener("click", function () {
+    state = JSON.parse(JSON.stringify(PRESETS[activePreset]));
+    renderInputs();
+    renderResults();
+  });
+
+  document.getElementById("btn-copy-summary").addEventListener("click", function () {
+    var scored = state.map(function (o) { return { opt: o, score: calcScore(o), trap: isTrap(o) }; }).sort(function (a, b) { return b.score - a.score; });
+    var lines = ["Second-Order Consequence Matrix Summary", "======================================"];
+    scored.forEach(function (r, idx) {
+      lines.push((idx + 1) + ". " + r.opt.name + " | Index: " + fmt(r.score) + " (O1:" + fmt(r.opt.o1) + ", O2:" + fmt(r.opt.o2) + ", O3:" + fmt(r.opt.o3) + ", Rev:" + r.opt.rev + "/10)" + (r.trap ? " [FIRST-ORDER TRAP]" : ""));
+    });
+    navigator.clipboard.writeText(lines.join("\n")).then(function () { window.ODToast("Executive brief copied!"); });
+  });
+
+  document.getElementById("btn-share-url").addEventListener("click", function () {
+    var url = location.origin + location.pathname + "#state=" + encodeURIComponent(JSON.stringify(state));
+    history.replaceState(null, "", "#state=" + encodeURIComponent(JSON.stringify(state)));
+    navigator.clipboard.writeText(url).then(function () { window.ODToast("Shareable matrix link copied!"); });
+  });
+
+  loadFromHash();
+  renderInputs();
+  renderResults();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering &amp; Workflow Automation ROI Calculator — Oliver Duval</title>
+  <meta name="description" content="Free calculator measuring annual hours reclaimed, manual error-rework savings, maintenance drag, and exact break-even weeks.">
+  <meta name="author" content="Oliver Duval">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="p:domain_verify" content="b1675ae48a145f008c6f848c269a43e9"/>
+  <link rel="canonical" href="https://oliverduvalxx.github.io/oliver-duval/tools/automation-roi-calculator/">
+  
+  <meta property="og:title" content="Engineering &amp; Workflow Automation ROI Calculator — Oliver Duval">
+  <meta property="og:description" content="Free calculator measuring annual hours reclaimed, manual error-rework savings, maintenance drag, and exact break-even weeks.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/tools/automation-roi-calculator/">
+  <meta property="og:site_name" content="Oliver Duval">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engineering &amp; Workflow Automation ROI Calculator — Oliver Duval">
+  <meta name="twitter:description" content="Free calculator measuring annual hours reclaimed, manual error-rework savings, maintenance drag, and exact break-even weeks.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Oliver Duval RSS" href="https://oliverduvalxx.github.io/oliver-duval/rss.xml">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191132378804462" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Engineering & Workflow Automation ROI Calculator",
+  "description": "Free calculator measuring annual hours reclaimed, manual error-rework savings, maintenance drag, and exact break-even weeks.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://oliverduvalxx.github.io/oliver-duval/tools/automation-roi-calculator/"
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="../../">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-text-col">
+          <span class="brand-title">Oliver Duval</span>
+          <span class="brand-sub">@oliver_duval</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="../../">Hub</a><a class="nav-link" href="../../dossiers/">Dossiers</a><a class="nav-link is-active" href="../../tools/">Tools</a><a class="nav-link" href="../../briefings/">Video Archive</a><a class="nav-link" href="../../about/">About</a><a class="nav-link is-lang" href="../../ar/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Hub</a><span>/</span><a href="../../tools/">Tools</a><span>/</span><span>Automation ROI Calculator</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="kicker">INTERACTIVE CALCULATOR · ENGINEERING ECONOMICS</div>
+        <h1 class="article-h1">Engineering &amp; Workflow Automation ROI Calculator</h1>
+        <p class="article-subtitle">Calculate real annual hours reclaimed, error-rework savings, maintenance drag, exact payback weeks, and 24-month net value before writing a single script.</p>
+      </header>
+
+      <div class="preset-row" aria-label="Workflow presets">
+        <button type="button" class="pill-btn is-active" data-preset="pdf">Preset: Arabic/EN PDF-to-Excel Invoices</button>
+        <button type="button" class="pill-btn" data-preset="matlab">Preset: MATLAB PID &amp; Lab Plot Pipeline</button>
+        <button type="button" class="pill-btn" data-preset="ops">Preset: Daily Content &amp; Reporting Queue</button>
+      </div>
+
+      <div class="tool-grid">
+        <section class="tool-panel" aria-label="Workflow automation inputs">
+          <h2>1. Manual Baseline &amp; Build Cost</h2>
+          <div class="field-group">
+            <div class="field-label"><span>Workflow Name</span></div>
+            <input class="tool-input" id="au-name" type="text" value="Arabic/English PDF-to-Excel Invoice Ledger">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Runs per Week (Across Team)</span><span class="field-val" id="av-runs">15 / wk</span></div>
+            <input class="tool-range" id="au-runs" type="range" min="1" max="120" step="1" value="15">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Manual Minutes per Run</span><span class="field-val" id="av-mins">25 min</span></div>
+            <input class="tool-range" id="au-mins" type="range" min="2" max="180" step="1" value="25">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Loaded Hourly Rate ($)</span><span class="field-val" id="av-rate">$35/hr</span></div>
+            <input class="tool-range" id="au-rate" type="range" min="5" max="150" step="5" value="35">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Manual Error Rate (%)</span><span class="field-val" id="av-err">6%</span></div>
+            <input class="tool-range" id="au-err" type="range" min="0" max="30" step="1" value="6">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Average Cost per Manual Error ($)</span><span class="field-val" id="av-errcost">$80</span></div>
+            <input class="tool-range" id="au-errcost" type="range" min="0" max="1000" step="10" value="80">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Upfront Engineering Build Hours</span><span class="field-val" id="av-build">20 hrs</span></div>
+            <input class="tool-range" id="au-build" type="range" min="2" max="200" step="2" value="20">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Monthly Maintenance Drag (Hours/Mo)</span><span class="field-val" id="av-maint">1.5 hrs</span></div>
+            <input class="tool-range" id="au-maint" type="range" min="0" max="25" step="0.5" value="1.5">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Monthly Cloud / SaaS Tooling Fee ($/Mo)</span><span class="field-val" id="av-saas">$0/mo</span></div>
+            <input class="tool-range" id="au-saas" type="range" min="0" max="500" step="10" value="0">
+          </div>
+        </section>
+
+        <section class="tool-panel" aria-label="Automation ROI outputs">
+          <h2>2. Payback Horizon &amp; 24-Month Cashflow</h2>
+          <div class="verdict-banner" id="au-verdict">Computing automation economics…</div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card is-good">
+              <div class="kpi-k">Net Hours Reclaimed / Yr</div>
+              <div class="kpi-v" id="au-hrs">0 hrs</div>
+              <div class="kpi-note">After subtracting maintenance drag</div>
+            </div>
+            <div class="kpi-card" id="au-pay-card">
+              <div class="kpi-k">Exact Payback Period</div>
+              <div class="kpi-v" id="au-payback">0 wks</div>
+              <div class="kpi-note">Target under 12 weeks</div>
+            </div>
+            <div class="kpi-card" id="au-y1-card">
+              <div class="kpi-k">Year-1 Net Value</div>
+              <div class="kpi-v" id="au-y1">$0</div>
+              <div class="kpi-note" id="au-y1-roi">Year-1 ROI %</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-k">3-Year Compounding Value</div>
+              <div class="kpi-v" id="au-y3">$0</div>
+              <div class="kpi-note" id="au-err-note">Error rework eliminated/yr</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap">
+            <svg id="au-chart" viewBox="0 0 560 225" role="img" aria-label="24-month cumulative net value curve"></svg>
+          </div>
+
+          <div class="tool-actions">
+            <button type="button" class="btn-gold" id="au-copy">Copy Business Case Brief</button>
+            <button type="button" class="btn-ghost" id="au-share">Copy Shareable Link</button>
+            <button type="button" class="btn-subtle" onclick="window.print()">Print / Save PDF</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="cta-panel" aria-label="Recommended code pack">
+        <div class="kicker">SHIP FASTER WITH ZERO MONTHLY SAAS FEES · $15 CODE PACK</div>
+        <h3>Cut Your Build Hours in Half With Production-Tested Starter Code</h3>
+        <p><strong>Engineering Automation Starter Pack</strong> bundles a documented MATLAB PID &amp; Bode Tuning Template (auto-exports CSV metrics &amp; dark/light thesis plots) plus a lightweight CPU-only <strong>Arabic/English RTL PDF-to-Excel Python Converter</strong> with live Excel formulas and deduplication audits.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://4384095243518.gumroad.com/l/igddcv?wanted=true" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener noreferrer" data-track-offer="tool_automation_roi_cta">Get Engineering Automation Starter Pack ($15) →</a>
+          <a class="btn-ghost" href="../../downloads/automation-roi-blueprint.pdf" download>Download Free 1-Page Automation Blueprint PDF</a>
+          <a class="btn-subtle" href="https://4384095243518.gumroad.com/subscribe" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_follow_tool3">Follow Free on Gumroad</a>
+        </div>
+      </section>
+    </div>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Oliver Duval</h4>
+            <p>Primary-source dossiers on institutional deception, cognitive decision frameworks, free interactive calculators, and precision engineering toolkits.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Tools</h4>
+            <ul class="footer-links">
+              <li><a href="../../dossiers/">All Dossiers</a></li>
+              <li><a href="../../tools/second-order-matrix/">Second-Order Matrix</a></li>
+              <li><a href="../../tools/risk-roi-stress-tester/">Risk/ROI Stress-Tester</a></li>
+              <li><a href="../../tools/automation-roi-calculator/">Automation ROI Calculator</a></li>
+              <li><a href="../../briefings/">Video Briefings Archive</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Channels &amp; Vault</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.youtube.com/@oliverduval25" target="_blank" rel="noopener noreferrer">YouTube @oliverduval25</a></li>
+              <li><a href="https://www.tiktok.com/@oliver_duval" target="_blank" rel="noopener noreferrer">TikTok @oliver_duval</a></li>
+              <li><a href="https://www.spreaker.com/show/7771628" target="_blank" rel="noopener noreferrer">Spreaker Podcast</a></li>
+              <li><a href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer">Telegram Free Vault</a></li>
+              <li><a href="../../ar/">الأرشيف المفقود (Arabic RTL)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal &amp; Trust</h4>
+            <ul class="footer-links">
+              <li><a href="../../about/">About Oliver Duval</a></li>
+              <li><a href="../../contact/">Contact &amp; Studio Inquiries</a></li>
+              <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../../terms-of-service/">Terms of Service</a></li>
+              <li><a href="../../rss.xml">RSS Feed</a> · <a href="../../sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Oliver Duval · Independent Editorial &amp; Engineering Hub.</span>
+          <span>Zero heavy trackers · Built for fast, verifiable strategic judgment.</span>
+        </div>
+    </div>
+  </footer>
+  <script src="../../assets/hub.js"></script>
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script>
+(function () {
+  var PRESETS = {
+    pdf: { name: "Arabic/English PDF-to-Excel Invoice Ledger", runs: 15, mins: 25, rate: 35, err: 6, errcost: 80, build: 20, maint: 1.5, saas: 0 },
+    matlab: { name: "MATLAB PID & Lab Publication Plots", runs: 8, mins: 45, rate: 40, err: 5, errcost: 60, build: 14, maint: 1.0, saas: 0 },
+    ops: { name: "Daily Content & Analytics Reporting Queue", runs: 21, mins: 20, rate: 45, err: 4, errcost: 50, build: 28, maint: 2.5, saas: 20 }
+  };
+
+  var ids = ["runs", "mins", "rate", "err", "errcost", "build", "maint", "saas"];
+  function val(id) { return Number(document.getElementById("au-" + id).value); }
+  function money(n) { return (n < 0 ? "-$" : "$") + Math.round(Math.abs(n)).toLocaleString("en-US"); }
+
+  function applyState(s) {
+    document.getElementById("au-name").value = s.name || "Workflow Automation";
+    ids.forEach(function (id) { if (s[id] !== undefined) document.getElementById("au-" + id).value = s[id]; });
+    compute();
+  }
+
+  function compute() {
+    var name = document.getElementById("au-name").value.trim() || "Workflow";
+    var runs = val("runs");
+    var mins = val("mins");
+    var rate = val("rate");
+    var err = val("err") / 100;
+    var errcost = val("errcost");
+    var build = val("build");
+    var maint = val("maint");
+    var saas = val("saas");
+
+    document.getElementById("av-runs").textContent = runs + " / wk";
+    document.getElementById("av-mins").textContent = mins + " min";
+    document.getElementById("av-rate").textContent = "$" + rate + "/hr";
+    document.getElementById("av-err").textContent = Math.round(err * 100) + "%";
+    document.getElementById("av-errcost").textContent = money(errcost);
+    document.getElementById("av-build").textContent = build + " hrs";
+    document.getElementById("av-maint").textContent = maint + " hrs";
+    document.getElementById("av-saas").textContent = money(saas) + "/mo";
+
+    var annualRuns = runs * 52;
+    var grossHrsYr = (annualRuns * mins) / 60;
+    var maintHrsYr = maint * 12;
+    var netHrsYr = grossHrsYr - maintHrsYr;
+
+    var laborSavedYr = grossHrsYr * rate;
+    var errorSavedYr = annualRuns * err * errcost;
+    var ongoingCostYr = (maintHrsYr * rate) + (saas * 12);
+    var buildCost = build * rate;
+
+    var monthlyNet = (laborSavedYr + errorSavedYr - ongoingCostYr) / 12;
+    var y1Net = (monthlyNet * 12) - buildCost;
+    var y3Net = (monthlyNet * 36) - buildCost;
+    var y1Roi = buildCost > 0 ? (y1Net / buildCost) * 100 : 0;
+    var paybackMonths = monthlyNet > 0 ? (buildCost / monthlyNet) : 999;
+    var paybackWeeks = paybackMonths * 4.33;
+
+    document.getElementById("au-hrs").textContent = Math.round(netHrsYr) + " hrs";
+    document.getElementById("au-payback").textContent = monthlyNet > 0 ? (paybackWeeks < 52 ? paybackWeeks.toFixed(1) + " wks" : paybackMonths.toFixed(1) + " mo") : "Never";
+    document.getElementById("au-y1").textContent = money(y1Net);
+    document.getElementById("au-y1-roi").textContent = "Year-1 ROI: " + (y1Roi >= 0 ? "+" : "") + y1Roi.toFixed(0) + "% (Build: " + money(buildCost) + ")";
+    document.getElementById("au-y3").textContent = money(y3Net);
+    document.getElementById("au-err-note").textContent = "Error savings: " + money(errorSavedYr) + "/yr";
+
+    var payCard = document.getElementById("au-pay-card");
+    payCard.className = "kpi-card " + (paybackWeeks <= 12 ? "is-good" : (paybackWeeks <= 26 ? "is-warn" : "is-danger"));
+    var y1Card = document.getElementById("au-y1-card");
+    y1Card.className = "kpi-card " + (y1Net > 0 ? "is-good" : "is-danger");
+
+    var verdict = document.getElementById("au-verdict");
+    if (monthlyNet <= 0) {
+      verdict.className = "verdict-banner is-danger";
+      verdict.innerHTML = "<strong>XKCD Maintenance Trap:</strong> Ongoing maintenance &amp; SaaS fees (" + money(ongoingCostYr) + "/yr) exceed gross savings. Simplify the manual process instead of coding.";
+    } else if (paybackWeeks <= 12) {
+      verdict.className = "verdict-banner is-good";
+      verdict.innerHTML = "<strong>Automate Immediately:</strong> Pays back in <strong>" + paybackWeeks.toFixed(1) + " weeks</strong>, reclaims <strong>" + Math.round(netHrsYr) + " net hrs/yr</strong>, and generates <strong>" + money(y3Net) + "</strong> over 3 years.";
+    } else {
+      verdict.className = "verdict-banner";
+      verdict.innerHTML = "<strong>Moderate Payback (" + paybackMonths.toFixed(1) + " mo):</strong> Worth building if you reuse a starter script to cut upfront engineering hours by 40–50%.";
+    }
+
+    // 24-Month Cumulative Cashflow SVG Curve
+    var pts = [];
+    for (var m = 0; m <= 24; m++) {
+      pts.push({ m: m, v: -buildCost + monthlyNet * m });
+    }
+    var minV = Math.min(-buildCost, pts[24].v, -100);
+    var maxV = Math.max(pts[24].v, 500);
+    var padL = 56, padR = 20, padT = 20, padB = 30;
+    var W = 560, H = 225;
+    function xOf(m) { return padL + (m / 24) * (W - padL - padR); }
+    function yOf(v) { return padT + ((maxV - v) / (maxV - minV)) * (H - padT - padB); }
+
+    var zeroY = yOf(0);
+    var poly = pts.map(function (pt) { return xOf(pt.m).toFixed(1) + "," + yOf(pt.v).toFixed(1); }).join(" ");
+    var parts = [
+      '<line x1="' + padL + '" y1="' + zeroY.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + zeroY.toFixed(1) + '" stroke="#44404A" stroke-width="1.2" stroke-dasharray="4 3"/>',
+      '<text x="' + (padL - 6) + '" y="' + (zeroY + 4).toFixed(1) + '" fill="#A9A297" font-size="10" text-anchor="end">$0</text>',
+      '<text x="' + (padL - 6) + '" y="' + (padT + 8) + '" fill="#3FA87B" font-size="10" text-anchor="end">' + money(maxV) + '</text>',
+      '<text x="' + (padL - 6) + '" y="' + (H - padB) + '" fill="#B83B3B" font-size="10" text-anchor="end">' + money(minV) + '</text>',
+      '<polyline fill="none" stroke="#C8A96A" stroke-width="2.8" points="' + poly + '"/>',
+      '<text x="' + padL + '" y="' + (H - 8) + '" fill="#A9A297" font-size="10">Month 0</text>',
+      '<text x="' + xOf(12).toFixed(1) + '" y="' + (H - 8) + '" fill="#A9A297" font-size="10" text-anchor="middle">Month 12</text>',
+      '<text x="' + xOf(24).toFixed(1) + '" y="' + (H - 8) + '" fill="#A9A297" font-size="10" text-anchor="end">Month 24</text>'
+    ];
+    if (paybackMonths > 0 && paybackMonths <= 24) {
+      var bx = xOf(paybackMonths);
+      parts.push('<circle cx="' + bx.toFixed(1) + '" cy="' + zeroY.toFixed(1) + '" r="5" fill="#3FA87B" stroke="#0E0E10" stroke-width="1.5"/>');
+      parts.push('<text x="' + Math.min(W - 95, bx + 8).toFixed(1) + '" y="' + Math.max(26, zeroY - 10).toFixed(1) + '" fill="#3FA87B" font-size="10.5" font-weight="700">Break-Even: ' + paybackMonths.toFixed(1) + 'm</text>');
+    }
+    document.getElementById("au-chart").innerHTML = parts.join("");
+
+    window._auSnap = { name: name, runs: runs, mins: mins, rate: rate, err: Math.round(err * 100), errcost: errcost, build: build, maint: maint, saas: saas, netHrsYr: Math.round(netHrsYr), paybackWeeks: paybackWeeks, y1Net: y1Net, y3Net: y3Net };
+  }
+
+  ids.forEach(function (id) { document.getElementById("au-" + id).addEventListener("input", compute); });
+  document.getElementById("au-name").addEventListener("input", compute);
+
+  document.querySelectorAll("[data-preset]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      applyState(PRESETS[btn.getAttribute("data-preset")]);
+    });
+  });
+
+  document.getElementById("au-copy").addEventListener("click", function () {
+    var s = window._auSnap;
+    var txt = "Automation ROI Brief: " + s.name + "\n" +
+      "Net Hours Reclaimed/Yr: " + s.netHrsYr + " hrs | Payback: " + s.paybackWeeks.toFixed(1) + " weeks\n" +
+      "Year-1 Net Value: " + money(s.y1Net) + " | 3-Year Net Value: " + money(s.y3Net);
+    navigator.clipboard.writeText(txt).then(function () { window.ODToast("Business case copied!"); });
+  });
+
+  document.getElementById("au-share").addEventListener("click", function () {
+    var s = window._auSnap;
+    var h = "#state=" + encodeURIComponent(JSON.stringify(s));
+    history.replaceState(null, "", h);
+    navigator.clipboard.writeText(location.origin + location.pathname + h).then(function () { window.ODToast("Shareable link copied!"); });
+  });
+
+  if (location.hash && location.hash.indexOf("#state=") === 0) {
+    try { applyState(JSON.parse(decodeURIComponent(location.hash.slice(7)))); return; } catch (e) {}
+  }
+  compute();
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "built_at_utc": "2026-12-30T21:09:38.761885+00:00",
+  "site_url": "https://oliverduvalxx.github.io/oliver-duval",
+  "adsense_active": true,
+  "adsense_pub_id": "ca-pub-2191132378804462",
+  "total_html_pages": 36,
+  "en_dossiers_count": 19,
+  "en_seed_dossiers_count": 15,
+  "ar_dossiers_count": 4,
+  "en_books_count": 2,
+  "en_shorts_indexed": 28,
+  "tools_count": 3,
+  "pins_generated": 22,
+  "pinterest_rss_items": 22,
+  "cheat_sheets_count": 3,
+  "cheat_sheets": [
+    {
+      "slug": "second-order-decision-cheat-sheet",
+      "filename": "second-order-decision-cheat-sheet.pdf",
+      "rel_url": "downloads/second-order-decision-cheat-sheet.pdf",
+      "title": "Second-Order Decision Cheat Sheet",
+      "tool_slug": "second-order-matrix",
+      "gumroad_id": "gumroad_second_order_toolkit",
+      "bytes": 74951
+    },
+    {
+      "slug": "executive-defense-checklist",
+      "filename": "executive-defense-checklist.pdf",
+      "rel_url": "downloads/executive-defense-checklist.pdf",
+      "title": "Executive Defense Checklist",
+      "tool_slug": "risk-roi-stress-tester",
+      "gumroad_id": "gumroad_executive_defense_deck",
+      "bytes": 74895
+    },
+    {
+      "slug": "automation-roi-blueprint",
+      "filename": "automation-roi-blueprint.pdf",
+      "rel_url": "downloads/automation-roi-blueprint.pdf",
+      "title": "Automation ROI Blueprint",
+      "tool_slug": "automation-roi-calculator",
+      "gumroad_id": "gumroad_engineering_starter_pack",
+      "bytes": 75085
+    }
+  ],
+  "total_en_dossier_words": 23223,
+  "total_ar_dossier_words": 2689,
+  "en_word_counts": {
+    "ep01-camp-century-project-iceworm": 1882,
+    "claude-desktop-umber-finch-deep-dive": 1509,
+    "second-order-consequence-ledger": 1456,
+    "zero-base-sunk-cost-reset": 1382,
+    "outside-view-base-rate-anchoring": 1339,
+    "adversarial-pre-mortem-protocol": 1263,
+    "asymmetric-frame-control-negotiation": 1278,
+    "project-azorian-glomar-explorer": 1385,
+    "operation-mincemeat-information-asymmetry": 1309,
+    "sosus-cold-war-undersea-acoustics": 1209,
+    "oak-ridge-compartmentalized-engineering": 1128,
+    "bretton-woods-1944-architecture": 1207,
+    "pid-control-loops-in-organizational-systems": 1302,
+    "automation-roi-engineering-economics": 1123,
+    "bilingual-rtl-document-engineering": 1090,
+    "principal-agent-asymmetry-software-trust": 1127,
+    "high-stakes-executive-defense-architecture": 1007,
+    "book-the-quiet-frame": 595,
+    "book-the-second-order-mind": 632
+  },
+  "ar_word_counts": {
+    "ep01-camp-century": 1252,
+    "operation-paperclip-1945": 518,
+    "timbuktu-manuscripts-rescue": 441,
+    "project-azorian-k129-ar": 478
+  }
+}

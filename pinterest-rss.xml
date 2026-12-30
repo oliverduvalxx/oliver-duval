@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oliver Duval — Decision Frameworks, Archives &amp; Interactive Tools</title>
+    <link>https://oliverduvalxx.github.io/oliver-duval/</link>
+    <description>Vertical visual briefings, declassified engineering dossiers, decision matrices, and free interactive calculators from Oliver Duval.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 21:09:37 +0000</lastBuildDate>
+    <atom:link href="https://oliverduvalxx.github.io/oliver-duval/pinterest-rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How the Pentagon Hid a Nuclear City Under an Ally's Feet for 37 Years</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/ep01-camp-century-project-iceworm/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/ep01-camp-century-project-iceworm/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declassified Archives</category>
+      <description>In November 2024, NASA radar traced straight geometric corridors 30 meters beneath northwestern Greenland — the frozen remains of Camp Century and Project Iceworm. This primary-source dossier examines how Washington built a nuclear-powered ice city as the public cover for a 4,000 km, 600-missile labyrinth beneath a NATO ally's nuclear-free territory, why glacial physics defeated the plan, and why the 1966 waste invoice is resurfacing.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/ep01-camp-century-project-iceworm.jpg" length="160416" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/ep01-camp-century-project-iceworm.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Inside 'Umber Finch': The Hidden 153-Query Scan Inside Claude Desktop</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/claude-desktop-umber-finch-deep-dive/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/claude-desktop-umber-finch-deep-dive/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Systems &amp; Privacy</category>
+      <description>Thirty seconds after you log into a desktop AI app you already trust, a silent signal crosses the network. It carries a decryption key. Inside the app bundle sits a binary file most users will never notice, let alone open. It unlocks, inspects the machine sitting under your hands, and sends a structured fingerprint back home. In late December 2026, reverse-engineers looking inside Anthropic's Claude Desktop build pulled that exact module into.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/claude-desktop-umber-finch-deep-dive.jpg" length="145247" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/claude-desktop-umber-finch-deep-dive.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Consequence Ledger: Mapping First-, Second-, and Third-Order Effects Before You Commit</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/second-order-consequence-ledger/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/second-order-consequence-ledger/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Decision Frameworks</category>
+      <description>Most high-cost strategic errors look rational inside a 30-day window because human intuition prices immediate relief at a steep premium while discounting delayed adaptation. The Consequence Ledger forces every major commitment across three explicit time horizons — immediate reaction (Order 1), adaptive counter-moves (Order 2), and structural compounding (Order 3) — before capital, reputation, or engineering capacity locks in.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/second-order-consequence-ledger.jpg" length="177682" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/second-order-consequence-ledger.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Zero-Base Reset: Escaping Sunk-Cost Gravity in Capital, Code, and Career Decisions</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/zero-base-sunk-cost-reset/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/zero-base-sunk-cost-reset/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Decision Frameworks</category>
+      <description>Sunk costs are never just numbers on an accounting sheet; they are public identities, past weekends, and political reputation tied to a failing bet. The Zero-Base Reset strips away historical spend and compares only two forward-looking quantities: ongoing monthly bleed versus one-time switching cost — turning an agonizing ego battle into clean arithmetic.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/zero-base-sunk-cost-reset.jpg" length="174275" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/zero-base-sunk-cost-reset.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Outside-View Anchoring: Why Reference-Class Forecasting Beats Narrative Confidence</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/outside-view-base-rate-anchoring/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/outside-view-base-rate-anchoring/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Decision Frameworks</category>
+      <description>Inside-view planning builds timelines and revenue projections from the specific story of your team, your unique edge, and your best-case sequence of milestones — which is why major technical builds and business launches routinely run 40% to 120% over schedule. Outside-View Anchoring starts from the empirical reference class before adjusting cautiously for verified edge.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/outside-view-base-rate-anchoring.jpg" length="180552" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/outside-view-base-rate-anchoring.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Adversarial Pre-Mortem: Institutionalizing Dissent Before Single-Point Failures Compound</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/adversarial-pre-mortem-protocol/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/adversarial-pre-mortem-protocol/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Decision Frameworks</category>
+      <description>Standard risk meetings fail because asking 'what could go wrong?' triggers social defensiveness and polite optimism. The Adversarial Pre-Mortem flips the psychological frame using prospective hindsight: it assumes the project has already failed catastrophically twelve months from today and assigns independent operators to write the autopsy before execution begins.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/adversarial-pre-mortem-protocol.jpg" length="171379" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/adversarial-pre-mortem-protocol.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Asymmetric Frame Control: Reading Hidden Incentives and Dismantling Manufactured Urgency</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/asymmetric-frame-control-negotiation/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/asymmetric-frame-control-negotiation/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Decision Frameworks</category>
+      <description>Capable professionals rarely lose negotiations because their deliverables or pricing lack merit. They lose because they step inside a conversational frame drawn by the counterparty — defending loaded accusations, racing artificial deadlines, and conceding scope just to relieve tension. Asymmetric Frame Control replaces theatrical aggression with calm diagnostic precision.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/asymmetric-frame-control-negotiation.jpg" length="171680" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/asymmetric-frame-control-negotiation.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Project Azorian (1974): Deep-Sea Engineering, Cover Stories, and the Origin of the Glomar Response</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/project-azorian-glomar-explorer/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/project-azorian-glomar-explorer/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declassified Archives</category>
+      <description>When Soviet ballistic-missile submarine K-129 sank nearly five kilometers beneath the North Pacific in 1968, Washington launched one of the most audacious covert engineering programs in modern history: Project Azorian. By building a colossal cover vessel under billionaire Howard Hughes's name, the operation pushed deep-ocean mechanics to their absolute structural limits — and accidentally birthed one of modern intelligence law's most famous.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/project-azorian-glomar-explorer.jpg" length="177616" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/project-azorian-glomar-explorer.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Operation Mincemeat (1943): How Engineered Confirmation Bias Redirected an Entire Military Theater</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/operation-mincemeat-information-asymmetry/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/operation-mincemeat-information-asymmetry/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declassified Archives</category>
+      <description>In spring 1943, everyone in Europe knew the Allied invasion of Sicily was the obvious geographic next step — which made surprise nearly impossible. Operation Mincemeat solved that strategic bind not by hiding Sicily, but by feeding German intelligence a meticulously crafted illusion that leveraged their own confirmation bias, chain-of-command pride, and fear of Balkan collapse.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/operation-mincemeat-information-asymmetry.jpg" length="176287" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/operation-mincemeat-information-asymmetry.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Project SOSUS: How a Classified Cold War Hydrophone Network Rewrote Ocean Engineering</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/sosus-cold-war-undersea-acoustics/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/sosus-cold-war-undersea-acoustics/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declassified Archives</category>
+      <description>In the early 1950s, tracking silent diesel and nuclear submarines across millions of square miles of opaque ocean seemed physically impossible. By exploiting a subtle acoustic waveguide called the SOFAR channel, the U.S. Navy built SOSUS — a classified seabed hydrophone network whose signal-processing breakthroughs quietly laid the foundation for modern spectral analysis and oceanography.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/sosus-cold-war-undersea-acoustics.jpg" length="174063" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/sosus-cold-war-undersea-acoustics.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Secret City of Oak Ridge: Industrial Scale, Compartmentalization, and Information Silos</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/oak-ridge-compartmentalized-engineering/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/oak-ridge-compartmentalized-engineering/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declassified Archives</category>
+      <description>Between 1943 and 1945, the U.S. government constructed a sprawling industrial city of 75,000 residents in eastern Tennessee that appeared on zero public maps. Oak Ridge proved that radical compartmentalization can protect mission secrecy at massive scale — while exposing the severe engineering friction, rework costs, and blind-spot trade-offs created when operators cannot see the whole system.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/oak-ridge-compartmentalized-engineering.jpg" length="181831" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/oak-ridge-compartmentalized-engineering.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Bretton Woods (1944) to the Nixon Shock (1971): Structural Incentives Inside Global Monetary Architecture</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/bretton-woods-1944-architecture/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/bretton-woods-1944-architecture/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declassified Archives</category>
+      <description>In July 1944, delegates from 44 Allied nations gathered at a remote New Hampshire hotel to prevent a repeat of 1930s competitive currency collapses. Behind closed doors, John Maynard Keynes and Harry Dexter White clashed over who would control global liquidity — resulting in a dollar-gold peg whose internal contradiction (the Triffin Dilemma) quietly built toward its 1971 collapse.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/bretton-woods-1944-architecture.jpg" length="181459" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/bretton-woods-1944-architecture.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Feedback Loops and PID Control: Why Over-Damped Teams Stall and Under-Damped Teams Oscillate</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/pid-control-loops-in-organizational-systems/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/pid-control-loops-in-organizational-systems/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Systems &amp; Engineering</category>
+      <description>Every closed-loop control engineer knows that pushing a physical plant harder does not automatically make it converge faster — excessive proportional gain creates violent overshoot and ringing, while missing integral action leaves permanent steady-state drift. Applying exact PID control intuition to software pipelines, publishing cadences, and operational teams exposes why most 'urgent fixes' destabilize the very systems they aim to improve.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/pid-control-loops-in-organizational-systems.jpg" length="179408" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/pid-control-loops-in-organizational-systems.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/automation-roi-engineering-economics/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/automation-roi-engineering-economics/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Systems &amp; Engineering</category>
+      <description>Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing maintenance drag when upstream inputs drift, and error-rework costs that dwarf raw labor minutes. A rigorous Automation Economics model calculates exact payback weeks, net 3-year value, and when to simplify a workflow before writing a single line of code.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/automation-roi-engineering-economics.jpg" length="185438" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/automation-roi-engineering-economics.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/bilingual-rtl-document-engineering/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/bilingual-rtl-document-engineering/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Systems &amp; Engineering</category>
+      <description>Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster: disconnected letters, backwards numbers, broken bidirectional punctuation, and silently corrupted invoice totals. Bilingual RTL Document Engineering breaks down the exact Unicode, OOXML, and lightweight CPU-only Python rules required to make Arabic/English pipelines bulletproof.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/bilingual-rtl-document-engineering.jpg" length="175874" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/bilingual-rtl-document-engineering.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Principal-Agent Asymmetry in Modern Software: Auditing Telemetry, Incentives, and Vendor Lock-In</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/principal-agent-asymmetry-software-trust/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/principal-agent-asymmetry-software-trust/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Systems &amp; Privacy</category>
+      <description>When you install a privileged desktop binary or build a core business pipeline on a closed cloud vendor, you enter a classic principal-agent relationship where the vendor's internal loss-control incentives routinely diverge from your operational privacy and portability. Auditing software by capability rather than press statements protects your leverage before a silent policy shift locks you in.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/principal-agent-asymmetry-software-trust.jpg" length="173910" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/principal-agent-asymmetry-software-trust.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Executive Defense Architecture: Structuring Board Reviews and Technical Proposals Under Scrutiny</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/high-stakes-executive-defense-architecture/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/high-stakes-executive-defense-architecture/</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Systems &amp; Engineering</category>
+      <description>Most technical presentations, board proposals, and engineering thesis defenses fail in the exact same way: they walk chronologically through the presenter's hard work while keeping the decision-maker waiting twenty minutes for the conclusion, risk proof, and ROI math. Executive Defense Architecture flips the sequence into a high-trust, pyramid-structured 10-slide defense.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/high-stakes-executive-defense-architecture.jpg" length="177210" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/high-stakes-executive-defense-architecture.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Quiet Frame</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/book-the-quiet-frame/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/book-the-quiet-frame/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Field Manuals &amp; Books</category>
+      <description>Most high-stakes rooms are decided before the first slide is clicked. Intelligent, capable people rarely lose negotiations, executive reviews, or key partnerships because their facts are weak. They lose because they step inside a frame drawn by someone else—defending loaded accusations, racing artificial Friday deadlines, apologizing for fair questions, and trading concessions just to release tension.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/book-the-quiet-frame.jpg" length="128864" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/book-the-quiet-frame.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>The Second-Order Mind</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/dossiers/book-the-second-order-mind/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/dossiers/book-the-second-order-mind/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Field Manuals &amp; Books</category>
+      <description>Most expensive mistakes do not feel reckless when you make them. They feel obvious, urgent, and completely justified—until the downstream bill arrives months later. Memorizing the names of cognitive biases rarely protects you inside a live meeting or a tight deadline. The Second-Order Mind is a concise, field-tested operating manual built for founders, executives, and independent thinkers who carry the cost of their own judgment. Across nine.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/book-the-second-order-mind.jpg" length="135039" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/book-the-second-order-mind.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Second-Order Consequence &amp; Decision Matrix (Free Interactive Calculator)</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/tools/second-order-matrix/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/tools/second-order-matrix/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Interactive Tools</category>
+      <description>Score up to 5 competing options across Order 1 (20%), Order 2 (40%), and Order 3 (40%) horizons with live SVG charts and First-Order Trap detection. Run the free Second-Order Consequence &amp; Decision Matrix directly in your browser with live SVG charts, preset real-world models, shareable state URLs, and a matching printable 1-page PDF cheat sheet from Oliver Duval.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/tool-second-order-matrix.jpg" length="149450" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/tool-second-order-matrix.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Project &amp; Career Risk/ROI Stress-Tester (Free Interactive Calculator)</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/tools/risk-roi-stress-tester/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/tools/risk-roi-stress-tester/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Interactive Tools</category>
+      <description>Model Bear, Base, and Bull payoffs, Outside-View Expected Value, Payback Months, Cost of Delay, and Downside Ruin Exposure against your reserves. Run the free Project &amp; Career Risk/ROI Stress-Tester directly in your browser with live SVG charts, preset real-world models, shareable state URLs, and a matching printable 1-page PDF cheat sheet from Oliver Duval.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/tool-risk-roi-stress-tester.jpg" length="146684" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/tool-risk-roi-stress-tester.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+    <item>
+      <title>Engineering &amp; Workflow Automation ROI Calculator (Free Interactive Calculator)</title>
+      <link>https://oliverduvalxx.github.io/oliver-duval/tools/automation-roi-calculator/</link>
+      <guid isPermaLink="true">https://oliverduvalxx.github.io/oliver-duval/tools/automation-roi-calculator/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Interactive Tools</category>
+      <description>Compute annual hours reclaimed, manual error-rework savings, maintenance drag, exact payback weeks, and a live 24-month cumulative cashflow curve. Run the free Engineering &amp; Workflow Automation ROI Calculator directly in your browser with live SVG charts, preset real-world models, shareable state URLs, and a matching printable 1-page PDF cheat sheet from Oliver Duval.</description>
+      <enclosure url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/tool-automation-roi-calculator.jpg" length="151377" type="image/jpeg" />
+      <media:content url="https://oliverduvalxx.github.io/oliver-duval/assets/pins/tool-automation-roi-calculator.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>

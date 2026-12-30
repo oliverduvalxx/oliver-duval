@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project &amp; Career Risk/ROI Stress-Tester — Oliver Duval</title>
+  <meta name="description" content="Free interactive scenario calculator modeling Bear/Base/Bull payoffs, Expected Value, Payback Months, and Downside Ruin Exposure.">
+  <meta name="author" content="Oliver Duval">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="p:domain_verify" content="b1675ae48a145f008c6f848c269a43e9"/>
+  <link rel="canonical" href="https://oliverduvalxx.github.io/oliver-duval/tools/risk-roi-stress-tester/">
+  
+  <meta property="og:title" content="Project &amp; Career Risk/ROI Stress-Tester — Oliver Duval">
+  <meta property="og:description" content="Free interactive scenario calculator modeling Bear/Base/Bull payoffs, Expected Value, Payback Months, and Downside Ruin Exposure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/tools/risk-roi-stress-tester/">
+  <meta property="og:site_name" content="Oliver Duval">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Project &amp; Career Risk/ROI Stress-Tester — Oliver Duval">
+  <meta name="twitter:description" content="Free interactive scenario calculator modeling Bear/Base/Bull payoffs, Expected Value, Payback Months, and Downside Ruin Exposure.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Oliver Duval RSS" href="https://oliverduvalxx.github.io/oliver-duval/rss.xml">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191132378804462" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Project & Career Risk/ROI Stress-Tester",
+  "description": "Free interactive scenario calculator modeling Bear/Base/Bull payoffs, Expected Value, Payback Months, and Downside Ruin Exposure.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://oliverduvalxx.github.io/oliver-duval/tools/risk-roi-stress-tester/"
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="../../">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-text-col">
+          <span class="brand-title">Oliver Duval</span>
+          <span class="brand-sub">@oliver_duval</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="../../">Hub</a><a class="nav-link" href="../../dossiers/">Dossiers</a><a class="nav-link is-active" href="../../tools/">Tools</a><a class="nav-link" href="../../briefings/">Video Archive</a><a class="nav-link" href="../../about/">About</a><a class="nav-link is-lang" href="../../ar/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Hub</a><span>/</span><a href="../../tools/">Tools</a><span>/</span><span>Risk/ROI Stress-Tester</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="kicker">INTERACTIVE CALCULATOR · ASYMMETRIC RISK ANALYSIS</div>
+        <h1 class="article-h1">Project &amp; Career Risk/ROI Stress-Tester</h1>
+        <p class="article-subtitle">Stress-test any capital project, client build, or career move across Bear, Base, and Bull scenarios — measuring Expected Value, Payback Horizon, Cost of Delay, and Downside Ruin Exposure.</p>
+      </header>
+
+      <div class="preset-row" aria-label="Scenario presets">
+        <button type="button" class="pill-btn is-active" data-preset="retainer">Preset: B2B Engineering Retainer</button>
+        <button type="button" class="pill-btn" data-preset="mvp">Preset: Digital Product / Micro-SaaS</button>
+        <button type="button" class="pill-btn" data-preset="career">Preset: Specialist Upskill / Career Switch</button>
+      </div>
+
+      <div class="tool-grid">
+        <section class="tool-panel" aria-label="Risk and ROI inputs">
+          <h2>1. Stress-Test Parameters</h2>
+          <div class="field-group">
+            <div class="field-label"><span>Project / Bet Name</span></div>
+            <input class="tool-input" id="rr-name" type="text" value="B2B Automation Retainer Launch">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Upfront Investment (Cash + Valued Hours, $)</span><span class="field-val" id="v-invest">$2,500</span></div>
+            <input class="tool-range" id="rr-invest" type="range" min="200" max="50000" step="100" value="2500">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Liquid Reserve Buffer Available ($)</span><span class="field-val" id="v-reserve">$10,000</span></div>
+            <input class="tool-range" id="rr-reserve" type="range" min="500" max="100000" step="500" value="10000">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Expected Monthly Net Upside — Base Case ($)</span><span class="field-val" id="v-upside">$1,200</span></div>
+            <input class="tool-range" id="rr-upside" type="range" min="100" max="15000" step="100" value="1200">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Success Probability (Outside-View P50 %)</span><span class="field-val" id="v-prob">55%</span></div>
+            <input class="tool-range" id="rr-prob" type="range" min="10" max="90" step="5" value="55">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Evaluation Horizon (Months)</span><span class="field-val" id="v-months">12 mo</span></div>
+            <input class="tool-range" id="rr-months" type="range" min="3" max="36" step="1" value="12">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Monthly Cost of Delay / Status-Quo Bleed ($)</span><span class="field-val" id="v-delay">$400</span></div>
+            <input class="tool-range" id="rr-delay" type="range" min="0" max="5000" step="50" value="400">
+          </div>
+          <div class="field-group">
+            <div class="field-label"><span>Bear-Case Recovery Salvage (%)</span><span class="field-val" id="v-salvage">25%</span></div>
+            <input class="tool-range" id="rr-salvage" type="range" min="0" max="80" step="5" value="25">
+          </div>
+        </section>
+
+        <section class="tool-panel" aria-label="Stress test readouts">
+          <h2>2. Stress-Test Readout &amp; Scenario Curves</h2>
+          <div class="verdict-banner" id="rr-verdict">Calculating scenario resilience…</div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card" id="rr-ev-card">
+              <div class="kpi-k">Probability-Weighted EV</div>
+              <div class="kpi-v" id="rr-ev">$0</div>
+              <div class="kpi-note" id="rr-roi-note">Expected ROI</div>
+            </div>
+            <div class="kpi-card" id="rr-ruin-card">
+              <div class="kpi-k">Max Bear Loss % of Reserve</div>
+              <div class="kpi-v" id="rr-ruin">0%</div>
+              <div class="kpi-note">Keep under 25% to avoid ruin</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-k">Base Payback Period</div>
+              <div class="kpi-v" id="rr-payback">0 mo</div>
+              <div class="kpi-note">Months to recover upfront capital</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-k">6-Month Cost of Inaction</div>
+              <div class="kpi-v" id="rr-delay-cost">$0</div>
+              <div class="kpi-note">Hidden drag if decision stalls</div>
+            </div>
+          </div>
+
+          <div class="chart-wrap">
+            <svg id="rr-chart" viewBox="0 0 560 220" role="img" aria-label="Bear Base Bull scenario payoff chart"></svg>
+          </div>
+
+          <table class="data-table">
+            <thead>
+              <tr><th>Scenario</th><th>Weight</th><th>Net Profit</th><th>ROI %</th></tr>
+            </thead>
+            <tbody id="rr-tbody"></tbody>
+          </table>
+
+          <div class="tool-actions">
+            <button type="button" class="btn-gold" id="rr-copy">Copy Defense Brief</button>
+            <button type="button" class="btn-ghost" id="rr-share">Copy Shareable Link</button>
+            <button type="button" class="btn-subtle" onclick="window.print()">Print / Save PDF</button>
+          </div>
+        </section>
+      </div>
+
+      <section class="cta-panel" aria-label="Recommended defense deck">
+        <div class="kicker">PRESENT YOUR NUMBERS WITH AUTHORITY · $12 PPTX TEMPLATE</div>
+        <h3>Defending This Business Case to a Board, Client, or Thesis Committee?</h3>
+        <p>Drop your Bear/Base/Bull readouts straight into the <strong>Executive Defense Deck Template</strong> — 10 obsidian-and-champagne-gold 16:9 PowerPoint slides engineered with native English LTR &amp; Arabic RTL layouts, editable native charts, benchmarking comparison tables, and a Slide 9 Risk &amp; Mitigation Matrix.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://4384095243518.gumroad.com/l/oydnbh?wanted=true" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener noreferrer" data-track-offer="tool_risk_roi_cta">Get Executive Defense Deck Template ($12) →</a>
+          <a class="btn-ghost" href="../../downloads/executive-defense-checklist.pdf" download>Download Free 1-Page Defense Checklist PDF</a>
+          <a class="btn-subtle" href="https://4384095243518.gumroad.com/subscribe" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_follow_tool2">Follow Free on Gumroad</a>
+        </div>
+      </section>
+    </div>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Oliver Duval</h4>
+            <p>Primary-source dossiers on institutional deception, cognitive decision frameworks, free interactive calculators, and precision engineering toolkits.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Tools</h4>
+            <ul class="footer-links">
+              <li><a href="../../dossiers/">All Dossiers</a></li>
+              <li><a href="../../tools/second-order-matrix/">Second-Order Matrix</a></li>
+              <li><a href="../../tools/risk-roi-stress-tester/">Risk/ROI Stress-Tester</a></li>
+              <li><a href="../../tools/automation-roi-calculator/">Automation ROI Calculator</a></li>
+              <li><a href="../../briefings/">Video Briefings Archive</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Channels &amp; Vault</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.youtube.com/@oliverduval25" target="_blank" rel="noopener noreferrer">YouTube @oliverduval25</a></li>
+              <li><a href="https://www.tiktok.com/@oliver_duval" target="_blank" rel="noopener noreferrer">TikTok @oliver_duval</a></li>
+              <li><a href="https://www.spreaker.com/show/7771628" target="_blank" rel="noopener noreferrer">Spreaker Podcast</a></li>
+              <li><a href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer">Telegram Free Vault</a></li>
+              <li><a href="../../ar/">الأرشيف المفقود (Arabic RTL)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal &amp; Trust</h4>
+            <ul class="footer-links">
+              <li><a href="../../about/">About Oliver Duval</a></li>
+              <li><a href="../../contact/">Contact &amp; Studio Inquiries</a></li>
+              <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../../terms-of-service/">Terms of Service</a></li>
+              <li><a href="../../rss.xml">RSS Feed</a> · <a href="../../sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Oliver Duval · Independent Editorial &amp; Engineering Hub.</span>
+          <span>Zero heavy trackers · Built for fast, verifiable strategic judgment.</span>
+        </div>
+    </div>
+  </footer>
+  <script src="../../assets/hub.js"></script>
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  <script>
+(function () {
+  var PRESETS = {
+    retainer: { name: "B2B Automation Retainer Launch", invest: 2500, reserve: 10000, upside: 1200, prob: 55, months: 12, delay: 400, salvage: 25 },
+    mvp: { name: "Digital Toolkit & Micro-SaaS Launch", invest: 4500, reserve: 15000, upside: 1800, prob: 40, months: 18, delay: 300, salvage: 15 },
+    career: { name: "High-Leverage Specialist Career Pivot", invest: 6000, reserve: 18000, upside: 1500, prob: 65, months: 24, delay: 600, salvage: 40 }
+  };
+
+  var ids = ["invest", "reserve", "upside", "prob", "months", "delay", "salvage"];
+  function getVal(id) { return Number(document.getElementById("rr-" + id).value); }
+  function money(n) { return (n < 0 ? "-$" : "$") + Math.round(Math.abs(n)).toLocaleString("en-US"); }
+
+  function applyState(s) {
+    document.getElementById("rr-name").value = s.name || "Project Stress Test";
+    ids.forEach(function (id) {
+      if (s[id] !== undefined) document.getElementById("rr-" + id).value = s[id];
+    });
+    compute();
+  }
+
+  function compute() {
+    var name = document.getElementById("rr-name").value.trim() || "Project";
+    var invest = getVal("invest");
+    var reserve = Math.max(1, getVal("reserve"));
+    var upside = getVal("upside");
+    var p = getVal("prob") / 100;
+    var months = getVal("months");
+    var delay = getVal("delay");
+    var salvage = getVal("salvage") / 100;
+
+    document.getElementById("v-invest").textContent = money(invest);
+    document.getElementById("v-reserve").textContent = money(reserve);
+    document.getElementById("v-upside").textContent = money(upside);
+    document.getElementById("v-prob").textContent = Math.round(p * 100) + "%";
+    document.getElementById("v-months").textContent = months + " mo";
+    document.getElementById("v-delay").textContent = money(delay);
+    document.getElementById("v-salvage").textContent = Math.round(salvage * 100) + "%";
+
+    var bearW = Math.max(0.10, Number((1 - p).toFixed(2)));
+    var baseW = Number((p * 0.65).toFixed(2));
+    var bullW = Number((1 - bearW - baseW).toFixed(2));
+
+    var bearNet = -(invest * (1 - salvage));
+    var baseNet = (upside * months) - invest;
+    var bullNet = (upside * 1.65 * months) - invest;
+
+    var ev = (bearW * bearNet) + (baseW * baseNet) + (bullW * bullNet);
+    var evRoi = (ev / invest) * 100;
+    var ruinPct = (Math.abs(bearNet) / reserve) * 100;
+    var payback = upside > 0 ? (invest / upside) : 99;
+    var delay6 = delay * 6;
+
+    document.getElementById("rr-ev").textContent = money(ev);
+    document.getElementById("rr-roi-note").textContent = "Expected ROI: " + (evRoi >= 0 ? "+" : "") + evRoi.toFixed(0) + "% over " + months + " mo";
+    document.getElementById("rr-ruin").textContent = ruinPct.toFixed(1) + "%";
+    document.getElementById("rr-payback").textContent = payback.toFixed(1) + " mo";
+    document.getElementById("rr-delay-cost").textContent = money(delay6);
+
+    var evCard = document.getElementById("rr-ev-card");
+    evCard.className = "kpi-card " + (ev > invest * 0.5 ? "is-good" : (ev > 0 ? "is-warn" : "is-danger"));
+    var ruinCard = document.getElementById("rr-ruin-card");
+    ruinCard.className = "kpi-card " + (ruinPct > 35 ? "is-danger" : (ruinPct > 20 ? "is-warn" : "is-good"));
+
+    var verdict = document.getElementById("rr-verdict");
+    if (ruinPct > 35) {
+      verdict.className = "verdict-banner is-danger";
+      verdict.innerHTML = "<strong>Ruin-Risk Warning:</strong> Bear case consumes <strong>" + ruinPct.toFixed(1) + "%</strong> of liquid reserves. Shrink upfront commitment into a bounded pilot before executing.";
+    } else if (ev <= 0) {
+      verdict.className = "verdict-banner is-danger";
+      verdict.innerHTML = "<strong>Negative Expected Value:</strong> Outside-view probability (" + Math.round(p * 100) + "%) does not justify " + money(invest) + " upfront. Raise upside leverage or cut fixed build cost.";
+    } else {
+      verdict.className = "verdict-banner is-good";
+      verdict.innerHTML = "<strong>Asymmetric Bet Approved:</strong> Positive EV of <strong>" + money(ev) + "</strong> with survivable Bear exposure (" + ruinPct.toFixed(1) + "% of reserve) and " + payback.toFixed(1) + "-month base payback.";
+    }
+
+    var rows = [
+      { label: "Bear Case (Failure / Salvage)", w: bearW, net: bearNet, col: "#B83B3B" },
+      { label: "Base Case (P50 Median)", w: baseW, net: baseNet, col: "#C8A96A" },
+      { label: "Bull Case (Asymmetric Upside)", w: bullW, net: bullNet, col: "#3FA87B" }
+    ];
+
+    document.getElementById("rr-tbody").innerHTML = rows.map(function (r) {
+      var roi = (r.net / invest) * 100;
+      return "<tr><td>" + r.label + "</td><td>" + Math.round(r.w * 100) + "%</td><td><strong>" + money(r.net) + "</strong></td><td>" + (roi >= 0 ? "+" : "") + roi.toFixed(0) + "%</td></tr>";
+    }).join("");
+
+    // SVG Scenario Comparison Chart
+    var svg = document.getElementById("rr-chart");
+    var maxAbs = Math.max(Math.abs(bearNet), Math.abs(baseNet), Math.abs(bullNet), 1000);
+    var zeroX = 240;
+    var span = 230;
+    var parts = [
+      '<line x1="' + zeroX + '" y1="16" x2="' + zeroX + '" y2="200" stroke="#44404A" stroke-width="1.5" stroke-dasharray="4 3"/>',
+      '<text x="' + zeroX + '" y="12" fill="#A9A297" font-size="10" text-anchor="middle">$0 Break-Even</text>'
+    ];
+    rows.forEach(function (r, idx) {
+      var y = 36 + idx * 54;
+      var w = (Math.abs(r.net) / maxAbs) * span;
+      var x = r.net >= 0 ? zeroX : zeroX - w;
+      parts.push('<text x="8" y="' + (y + 18) + '" fill="#F4F0E8" font-size="11.5" font-weight="600">' + r.label.split(" (")[0] + ' (' + Math.round(r.w * 100) + '%)</text>');
+      parts.push('<rect x="' + x.toFixed(1) + '" y="' + (y + 2) + '" width="' + Math.max(4, w).toFixed(1) + '" height="24" rx="6" fill="' + r.col + '"/>');
+      var tx = r.net >= 0 ? x + Math.max(4, w) + 6 : x - 6;
+      parts.push('<text x="' + tx.toFixed(1) + '" y="' + (y + 18) + '" fill="#E4CB93" font-size="11" font-weight="700" text-anchor="' + (r.net >= 0 ? "start" : "end") + '">' + money(r.net) + '</text>');
+    });
+    svg.innerHTML = parts.join("");
+
+    window._rrSnap = { name: name, invest: invest, reserve: reserve, upside: upside, prob: Math.round(p * 100), months: months, delay: delay, salvage: Math.round(salvage * 100), ev: ev, ruinPct: ruinPct, payback: payback };
+  }
+
+  ids.forEach(function (id) { document.getElementById("rr-" + id).addEventListener("input", compute); });
+  document.getElementById("rr-name").addEventListener("input", compute);
+
+  document.querySelectorAll("[data-preset]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll("[data-preset]").forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      applyState(PRESETS[btn.getAttribute("data-preset")]);
+    });
+  });
+
+  document.getElementById("rr-copy").addEventListener("click", function () {
+    var s = window._rrSnap;
+    var txt = "Risk/ROI Stress Test: " + s.name + "\n" +
+      "Upfront Investment: " + money(s.invest) + " | Reserve: " + money(s.reserve) + "\n" +
+      "Outside-View P50: " + s.prob + "% | Horizon: " + s.months + " months\n" +
+      "Probability-Weighted EV: " + money(s.ev) + " | Base Payback: " + s.payback.toFixed(1) + " mo\n" +
+      "Max Bear Loss vs Reserve: " + s.ruinPct.toFixed(1) + "%";
+    navigator.clipboard.writeText(txt).then(function () { window.ODToast("Defense brief copied!"); });
+  });
+
+  document.getElementById("rr-share").addEventListener("click", function () {
+    var s = window._rrSnap;
+    var h = "#state=" + encodeURIComponent(JSON.stringify(s));
+    history.replaceState(null, "", h);
+    navigator.clipboard.writeText(location.origin + location.pathname + h).then(function () { window.ODToast("Shareable link copied!"); });
+  });
+
+  if (location.hash && location.hash.indexOf("#state=") === 0) {
+    try { applyState(JSON.parse(decodeURIComponent(location.hash.slice(7)))); return; } catch (e) {}
+  }
+  compute();
+})();
+
+</script>
+</body>
+</html>

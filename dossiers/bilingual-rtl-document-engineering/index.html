@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption — Oliver Duval</title>
+  <meta name="description" content="Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster: disconnected letter">
+  <meta name="author" content="Oliver Duval">
+  <meta name="theme-color" content="#0E0E10">
+  <meta name="p:domain_verify" content="b1675ae48a145f008c6f848c269a43e9"/>
+  <link rel="canonical" href="https://oliverduvalxx.github.io/oliver-duval/dossiers/bilingual-rtl-document-engineering/">
+  
+  <meta property="og:title" content="Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption — Oliver Duval">
+  <meta property="og:description" content="Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster: disconnected letter">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://oliverduvalxx.github.io/oliver-duval/dossiers/bilingual-rtl-document-engineering/">
+  <meta property="og:site_name" content="Oliver Duval">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption — Oliver Duval">
+  <meta name="twitter:description" content="Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster: disconnected letter">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0E10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='none' stroke='%23C8A96A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='bold' fill='%23C8A96A'%3EOD%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Oliver Duval RSS" href="https://oliverduvalxx.github.io/oliver-duval/rss.xml">
+  <link rel="stylesheet" href="../../assets/hub.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2191132378804462" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption",
+  "description": "Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster: disconnected letters, backwards numbers, broken bidirectional punctuation, and silently corrupted invoice totals. Bilingual RTL Document En",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-30",
+  "wordCount": 1090,
+  "author": {
+    "@type": "Person",
+    "name": "Oliver Duval",
+    "url": "https://oliverduvalxx.github.io/oliver-duval/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Oliver Duval",
+    "url": "https://oliverduvalxx.github.io/oliver-duval/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://oliverduvalxx.github.io/oliver-duval/dossiers/bilingual-rtl-document-engineering/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hub",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dossiers",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/dossiers/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption",
+      "item": "https://oliverduvalxx.github.io/oliver-duval/dossiers/bilingual-rtl-document-engineering/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Should you use arabic_reshaper or python-bidi when writing Arabic text to Excel or PowerPoint?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — never reshape text destined for Excel, PowerPoint, Word, or HTML. Those engines perform native Arabic shaping automatically; write pure logical UTF-8 and enable native RTL sheet/paragraph properties instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do Arabic letters sometimes extract backwards from PDF invoices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many legacy PDF generators embed Arabic glyphs in visual left-to-right order using Unicode Presentation Forms (U+FB50–FEFF). Normalizing with NFKC and restoring logical order while protecting embedded LTR numbers fixes the issue cleanly."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you need heavy GPU OCR to convert Arabic PDFs to Excel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Digital-native PDFs extract cleanly in milliseconds on CPU using PyMuPDF and Python stdlib. Reserve lightweight local Tesseract (ara+eng) strictly for pages detected as scanned images."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which fonts work best for clean bilingual English LTR and Arabic RTL PowerPoint decks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Segoe UI works reliably across every Windows machine out of the box without missing-font reflow, and pairs cleanly with Cairo or Tajawal when custom Arabic typography is installed."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="../../">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-text-col">
+          <span class="brand-title">Oliver Duval</span>
+          <span class="brand-sub">@oliver_duval</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a class="nav-link" href="../../">Hub</a><a class="nav-link is-active" href="../../dossiers/">Dossiers</a><a class="nav-link" href="../../tools/">Tools</a><a class="nav-link" href="../../briefings/">Video Archive</a><a class="nav-link" href="../../about/">About</a><a class="nav-link is-lang" href="../../ar/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <article class="article-container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../../">Hub</a><span>/</span><a href="../../dossiers/">Dossiers</a><span>/</span><span>Systems &amp; Engineering</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="kicker">DATA &amp; DOCUMENT ENGINEERING · DOSSIER 13</div>
+        <h1 class="article-h1">Bilingual Document Engineering: Solving Arabic/English RTL Data Pipelines Without Silent Corruption</h1>
+        <p class="article-subtitle">How to extract mixed RTL PDFs, prevent reversed Unicode glyphs, and output audit-ready Excel and PowerPoint deliverables</p>
+        <div class="article-meta-row">
+          <span>By <strong>Oliver Duval</strong></span>
+          <span>Published 2026-12-28</span>
+          <span>1,090 words · 5 min read</span>
+        </div>
+      </header>
+
+      <section class="exec-summary-box" aria-label="Executive summary">
+        <h2>Executive Summary</h2>
+        <p>Anyone who has ever pasted Arabic tables out of a PDF or opened an automated spreadsheet built by an English-only script knows the disaster: disconnected letters, backwards numbers, broken bidirectional punctuation, and silently corrupted invoice totals. Bilingual RTL Document Engineering breaks down the exact Unicode, OOXML, and lightweight CPU-only Python rules required to make Arabic/English pipelines bulletproof.</p>
+      </section>
+
+      
+      
+      
+      <aside class="ad-slot" data-adsense-slot="article_top" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <div class="prose">
+        <h2>Why English-Only Document Scripts Silently Break Arabic Data</h2>
+<p>Across the Middle East and North Africa — from Cairo engineering firms and Riyadh logistics desks to bilingual university committees — business operations run continuously on mixed Arabic and English documents. Supplier invoices combine Arabic line descriptions with Latin SKU codes, English VAT labels, and Western Arabic numerals. Executive decks blend Arabic strategic headings with English engineering acronyms like CAD, PID, ROI, and ISO tolerances.</p>
+<p>Yet ninety percent of off-the-shelf PDF converters, spreadsheet generators, and slide templates were built strictly around Left-to-Right (LTR) assumptions. When fed mixed Arabic/English files, these scripts fail in subtle, infuriating ways. Letters appear disconnected (&#x27;م ر ح ب ا&#x27;) or reversed left-to-right. Parentheses flip backward around dates. Currency codes jump to the wrong end of numbers. Worse, developers who discover &#x27;arabic_reshaper&#x27; and &#x27;python-bidi&#x27; often make the problem permanent by running visual reshaping on text destined for Excel or PowerPoint — which breaks Excel search, sorting, spell-check, and copy-paste forever.</p><h2>The Golden Rule of RTL: Logical Order vs. Visual Shaping</h2>
+<p>Mastering bilingual engineering starts with one crisp separation that eliminates eighty percent of all RTL bugs: know whether your target rendering engine handles Unicode Bidirectional (BiDi) layout natively or not.</p>
+<p>Modern browsers (HTML with dir=&#x27;rtl&#x27;), Microsoft Excel, Microsoft PowerPoint, Microsoft Word, and Google Sheets ALL contain native HarfBuzz/DirectWrite/Uniscribe text shapers. Therefore, any text written into HTML, `.xlsx`, `.pptx`, or `.docx` MUST remain in pure logical Unicode UTF-8 order — NEVER visually reshaped or reversed with BiDi libraries! Instead, you declare direction structurally at the container level: `dir=&#x27;rtl&#x27;` in HTML, `ws.views.sheetView[0].rightToLeft = True` plus `Alignment(readingOrder=2)` in openpyxl, and `&lt;a:pPr rtl=&#x27;1&#x27;&gt;` in PowerPoint OOXML.</p>
+<p>Conversely, static raster/canvas engines that lack native Arabic shaping (such as basic PIL/Pillow without libraqm, Matplotlib figures, or ReportLab PDF canvas calls) require explicit shaping via `arabic_reshaper` + `python-bidi` strictly at render time — and never inside the underlying JSON or database source of truth. Violating that boundary is the number-one source of corrupted bilingual archives.</p>
+      <aside class="ad-slot" data-adsense-slot="in_article_mid" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside><h2>Rescuing Legacy Arabic PDFs on Low-RAM Machines</h2>
+<p>Extracting tabular data from real-world Arabic PDFs presents an extra twist: older accounting and ERP systems often embed Arabic text inside PDFs using Unicode Presentation Forms (code points U+FB50 to U+FEFF) stored in reverse visual glyph order rather than logical reading order. When a naive extractor dumps that text straight into CSV, every Arabic word reads backwards and contains presentation glyphs that fail standard text queries.</p>
+<p>A lightweight CPU-only Python pipeline (using PyMuPDF/fitz + standard `unicodedata`, running smoothly in under 150 MB of RAM with zero GPU bloat) solves this cleanly in three passes. First, apply `unicodedata.normalize(&#x27;NFKC&#x27;, text)` to fold Presentation Forms cleanly back into canonical base Arabic letters (U+0600–U+06FF). Second, detect visually reversed Arabic spans using word-shape heuristics and flip strictly the reversed Arabic runs while preserving embedded LTR tokens (invoice IDs, dates like `2026-12-28`, decimals like `14,250.50`, and English acronyms). Third, flag image-only scanned pages automatically so only true scans invoke local Tesseract (`ara+eng`), avoiding wasted CPU cycles on digital-native PDFs.</p><h2>Why Live Formulas and Deduplication Audits Matter in Excel Output</h2>
+<p>Many commercial PDF-to-Excel tools dump hardcoded numeric strings into spreadsheet cells and declare victory. For finance analysts and engineers, hardcoded totals are a liability: the moment an auditor adjusts one unit price or corrects a tax rate, static numbers go out of sync silently.</p>
+<p>Production-grade automated workbooks follow three non-negotiable standards. First, store parsed numbers as real floating-point or currency types rather than text strings. Second, generate live Excel formulas (`=ROUND(D2*E2,2)`, `=SUM(F2:F50)`, `=AVERAGE(...)`, `=COUNTA(...)`) so the spreadsheet remains an interactive engineering and accounting instrument. Third, run deterministic row deduplication — catching duplicate header rows repeated across multi-page PDF tables — and append a dedicated Audit Summary tab listing source filename, page count, rows extracted, duplicates removed, and checksum totals so any reviewer can verify accuracy in ten seconds.</p><h2>Bilingual Slide Architecture Without Layout Collapse</h2>
+<p>The exact same structural discipline transforms bilingual PowerPoint decks for executive reviews and graduation project defenses. Copying Arabic bullets into an English slide master leaves bullets floating on the left edge, title bars misaligned, and chart legends colliding with axis labels.</p>
+<p>Engineering bilingual OOXML templates cleanly means setting explicit complex-script font definitions (`&lt;a:cs typeface=&#x27;Segoe UI&#x27;/&gt;` or `Cairo`/`Tajawal`), native right-aligned RTL text anchors on Arabic divider and findings slides, mirrored visual hierarchy so the eye flows smoothly right-to-left, and native editable PowerPoint charts rather than blurry static screenshots. Whether you are automating monthly invoices or defending a multi-million-dollar proposal in Cairo or Riyadh, clean RTL engineering immediately signals rare craftsmanship.</p>
+      </div>
+
+      
+        <section class="timeline-box" aria-label="Structured timeline">
+          <div class="kicker">CHRONOLOGY &amp; FIELD PROTOCOL</div>
+          <h2 style="margin:0;font-family:var(--font-serif);font-size:1.25rem;">Structured Timeline &amp; Milestones</h2>
+          <ol class="timeline-list"><li class="timeline-item"><div class="timeline-date">Layer 01</div><div class="timeline-event">Inspect PDF text streams first: distinguish native logical/presentation-form text from image-only scanned pages.</div></li><li class="timeline-item"><div class="timeline-date">Layer 02</div><div class="timeline-event">Normalize Unicode Presentation Forms (U+FB50–FEFF) back to clean logical UTF-8 via NFKC without double-reshaping.</div></li><li class="timeline-item"><div class="timeline-date">Layer 03</div><div class="timeline-event">Detect and repair visual-order reversed runs while protecting embedded LTR numerals, SKUs, and Latin brand strings.</div></li><li class="timeline-item"><div class="timeline-date">Layer 04</div><div class="timeline-event">Write native OOXML RTL properties in Excel (rightToLeft=True, readingOrder=2) and PowerPoint (rtl=&#x27;1&#x27;) — never pre-shape Office strings.</div></li><li class="timeline-item"><div class="timeline-date">Layer 05</div><div class="timeline-event">Attach live working Excel formulas (ROUND, SUM, AVERAGE) and an automated audit tab verifying row deduplication.</div></li></ol>
+        </section>
+      
+        <aside class="aff-box" aria-label="Companion interactive calculator">
+          <div class="kicker">INTERACTIVE COMPANION TOOL · FREE</div>
+          <h3 style="margin:4px 0 6px;font-size:1.06rem;">Run the Numbers Live: Engineering &amp; Workflow Automation ROI Calculator</h3>
+          <p style="margin:0 0 12px;color:var(--text-soft);font-size:0.90rem;">Compute annual hours reclaimed, manual error-rework savings, maintenance drag, exact payback weeks, and a live 24-month cumulative cashflow curve.</p>
+          <a class="btn-ghost" href="../../tools/automation-roi-calculator/">Launch Interactive Calculator →</a>
+        </aside>
+
+      <section class="cta-panel" aria-label="Contextual Gumroad toolkit">
+        <div class="kicker">MATCHED DIGITAL TOOLKIT · $15 · Code Pack</div>
+        <h3>Engineering Automation Starter Pack</h3>
+        <p>Built for students &amp; engineers: documented PID step/Bode tuning script plus a reusable Arabic/English RTL-safe PDF-to-Excel converter.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="https://4384095243518.gumroad.com/l/igddcv?wanted=true" data-gumroad-overlay-checkout="true" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_engineering_starter_pack">Get the Starter Pack →</a>
+          <a class="btn-ghost" href="../../downloads/automation-roi-blueprint.pdf" download>Free 1-Page PDF: Automation ROI Blueprint</a>
+          <a class="btn-subtle" href="https://4384095243518.gumroad.com/subscribe" target="_blank" rel="noopener noreferrer" data-track-offer="gumroad_follow_dossier">Follow Free on Gumroad</a>
+        </div>
+      </section>
+
+      <section class="aff-box" aria-label="Telegram Free and VIP Vault">
+        <div class="kicker">TELEGRAM INTELLIGENCE VAULT</div>
+        <h3 style="margin:4px 0 6px;font-size:1.08rem;">Get Printable PDF Dossiers &amp; Audio Briefings Direct on Telegram</h3>
+        <p style="margin:0 0 14px;color:var(--text-soft);font-size:0.90rem;">Join the free public channel <strong>@OliverDuvalVault</strong> for weekly summaries, or unlock full printable PDF dossiers &amp; lossless podcast audio inside the VIP Vault.</p>
+        <div class="hero-actions">
+          <a class="btn-ghost" href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer" data-track-offer="tg_en_free">Join Free Vault (@OliverDuvalVault)</a>
+          <a class="btn-subtle" href="https://t.me/+Q-5PPI_uFu0wZGVk" target="_blank" rel="noopener noreferrer" data-track-offer="tg_en_vip">Access VIP Vault (250 Stars) →</a>
+        </div>
+      </section>
+
+      
+        <section class="faq-section" aria-label="Frequently asked questions">
+          <div class="kicker">PRIMARY QUESTIONS</div>
+          <h2 style="margin:0 0 14px;font-family:var(--font-serif);font-size:1.35rem;">Frequently Asked Questions</h2>
+          <details class="faq-item"><summary>Should you use arabic_reshaper or python-bidi when writing Arabic text to Excel or PowerPoint?</summary><div class="faq-answer">No — never reshape text destined for Excel, PowerPoint, Word, or HTML. Those engines perform native Arabic shaping automatically; write pure logical UTF-8 and enable native RTL sheet/paragraph properties instead.</div></details><details class="faq-item"><summary>Why do Arabic letters sometimes extract backwards from PDF invoices?</summary><div class="faq-answer">Many legacy PDF generators embed Arabic glyphs in visual left-to-right order using Unicode Presentation Forms (U+FB50–FEFF). Normalizing with NFKC and restoring logical order while protecting embedded LTR numbers fixes the issue cleanly.</div></details><details class="faq-item"><summary>Do you need heavy GPU OCR to convert Arabic PDFs to Excel?</summary><div class="faq-answer">No. Digital-native PDFs extract cleanly in milliseconds on CPU using PyMuPDF and Python stdlib. Reserve lightweight local Tesseract (ara+eng) strictly for pages detected as scanned images.</div></details><details class="faq-item"><summary>Which fonts work best for clean bilingual English LTR and Arabic RTL PowerPoint decks?</summary><div class="faq-answer">Segoe UI works reliably across every Windows machine out of the box without missing-font reflow, and pairs cleanly with Cairo or Tajawal when custom Arabic typography is installed.</div></details>
+        </section>
+      
+      <aside class="ad-slot" data-adsense-slot="article_bottom" aria-label="Advertisement">
+        <div class="ad-slot-label">Advertisement</div>
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2191132378804462" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+
+      <section class="section-block" style="margin-top:42px;">
+        <div class="section-head">
+          <div>
+            <div class="kicker">CONTINUE READING</div>
+            <h2 class="section-title">Related Dossiers &amp; Field Manuals</h2>
+          </div>
+          <div style="font-size:0.84rem;color:var(--muted);">Books: <a href="../../dossiers/book-the-quiet-frame/">The Quiet Frame</a> · <a href="../../dossiers/book-the-second-order-mind/">The Second-Order Mind</a></div>
+        </div>
+        <div class="grid-3">
+          <a class="card" href="../../dossiers/automation-roi-engineering-economics/">
+          <div class="card-meta"><span class="badge">Systems &amp; Engineering</span></div>
+          <h3 class="card-title">The Economics of Workflow Automation: Measuring Break-Even Latency, Maintenance Drag, and Leverage</h3>
+          <p class="card-body">Engineers love automating repetitive tasks, yet naive automation calculations ignore the two variables that kill real-world payback: ongoing…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a><a class="card" href="../../dossiers/pid-control-loops-in-organizational-systems/">
+          <div class="card-meta"><span class="badge">Systems &amp; Engineering</span></div>
+          <h3 class="card-title">Feedback Loops and PID Control: Why Over-Damped Teams Stall and Under-Damped Teams Oscillate</h3>
+          <p class="card-body">Every closed-loop control engineer knows that pushing a physical plant harder does not automatically make it converge faster — excessive pro…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a><a class="card" href="../../dossiers/high-stakes-executive-defense-architecture/">
+          <div class="card-meta"><span class="badge">Systems &amp; Engineering</span></div>
+          <h3 class="card-title">Executive Defense Architecture: Structuring Board Reviews and Technical Proposals Under Scrutiny</h3>
+          <p class="card-body">Most technical presentations, board proposals, and engineering thesis defenses fail in the exact same way: they walk chronologically through…</p>
+          <div class="card-foot"><span>Read Dossier</span><span>→</span></div>
+        </a>
+        </div>
+      </section>
+    </article>
+    
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Oliver Duval</h4>
+            <p>Primary-source dossiers on institutional deception, cognitive decision frameworks, free interactive calculators, and precision engineering toolkits.</p>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Tools</h4>
+            <ul class="footer-links">
+              <li><a href="../../dossiers/">All Dossiers</a></li>
+              <li><a href="../../tools/second-order-matrix/">Second-Order Matrix</a></li>
+              <li><a href="../../tools/risk-roi-stress-tester/">Risk/ROI Stress-Tester</a></li>
+              <li><a href="../../tools/automation-roi-calculator/">Automation ROI Calculator</a></li>
+              <li><a href="../../briefings/">Video Briefings Archive</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Channels &amp; Vault</h4>
+            <ul class="footer-links">
+              <li><a href="https://www.youtube.com/@oliverduval25" target="_blank" rel="noopener noreferrer">YouTube @oliverduval25</a></li>
+              <li><a href="https://www.tiktok.com/@oliver_duval" target="_blank" rel="noopener noreferrer">TikTok @oliver_duval</a></li>
+              <li><a href="https://www.spreaker.com/show/7771628" target="_blank" rel="noopener noreferrer">Spreaker Podcast</a></li>
+              <li><a href="https://t.me/OliverDuvalVault" target="_blank" rel="noopener noreferrer">Telegram Free Vault</a></li>
+              <li><a href="../../ar/">الأرشيف المفقود (Arabic RTL)</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal &amp; Trust</h4>
+            <ul class="footer-links">
+              <li><a href="../../about/">About Oliver Duval</a></li>
+              <li><a href="../../contact/">Contact &amp; Studio Inquiries</a></li>
+              <li><a href="../../privacy-policy/">Privacy Policy</a></li>
+              <li><a href="../../terms-of-service/">Terms of Service</a></li>
+              <li><a href="../../rss.xml">RSS Feed</a> · <a href="../../sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Oliver Duval · Independent Editorial &amp; Engineering Hub.</span>
+          <span>Zero heavy trackers · Built for fast, verifiable strategic judgment.</span>
+        </div>
+    </div>
+  </footer>
+  <script src="../../assets/hub.js"></script>
+  <script src="https://gumroad.com/js/gumroad.js" defer></script>
+  
+</body>
+</html>
